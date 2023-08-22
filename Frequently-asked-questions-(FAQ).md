@@ -5,7 +5,7 @@ Under construction
 uBO = uBlock Origin.
 uBOL = uBlock Origin Lite.
 
-[Which filtering capabilities can't be ported to MV3](#which-filtering-capabilities-cant-be-ported-to-mv3)
+- [Which filtering capabilities can't be ported to MV3](#which-filtering-capabilities-cant-be-ported-to-mv3)
 
 ### Which filtering capabilities can't be ported to MV3
 
