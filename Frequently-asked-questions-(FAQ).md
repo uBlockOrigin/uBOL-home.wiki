@@ -20,7 +20,7 @@ The declarativeNetRequest API does not allow to filter according to the content 
 - [No large media elements](https://github.com/gorhill/uBlock/wiki/Per-site-switches#no-large-media-elements) per-site switch
 - [`header=` filter option](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#header)
 
-The following filter options either can't be translated into DNR rules:
+The following filter options can't be translated into DNR rules:
 
 - [`strict1p`](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#strict1p), [`strict3p`](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#strict3p): whether a network request is same-origin as its initiator
 - [`redirect-rule=`](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#redirect-rule): the DNR API does not support redirect-if-blocked concept
