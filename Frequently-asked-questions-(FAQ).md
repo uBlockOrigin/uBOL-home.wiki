@@ -8,6 +8,7 @@ uBOL = uBlock Origin Lite.
 ---
 
 - [Filtering capabilities which can't be ported to MV3](#filtering-capabilities-which-cant-be-ported-to-mv3)
+- [Filtering capabilities which can't enforced without broad read/modify permissions](#filtering-capabilities-which-cant-enforced-without-broad-readmodify-permissions)
 
 ---
 
@@ -27,9 +28,15 @@ The declarativeNetRequest API does not allow to filter according to the content 
 The following filter options can't be translated into DNR rules:
 
 - [`strict1p`](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#strict1p), [`strict3p`](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#strict3p): whether a network request is same-origin as its initiator
+- Entity-based values for [`domain=`](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#domain) filter option ([webextensions #394](https://github.com/w3c/webextensions/issues/394))
 - [`redirect-rule=`](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#redirect-rule): the DNR API does not support redirect-if-blocked concept
 - Regex-based [`removeparam=`](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#removeparam) modifier filter options
 - Exceptions for [all modifier filter options](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#modifier-filters) are not possible
 
-
 [CNAME-uncloaking](https://en.wikipedia.org/wiki/UBlock_Origin#CNAME-uncloaking_third-party_trackers_in_Firefox) is up to each DNR implementation; no DNR implementation supports this capability at time of writing.
+
+### Filtering capabilities which can't enforced without broad read/modify permissions
+
+The following [modifier filter options](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#modifier-filters) can't be enforced without broad read/modify permissions, i.e. when default mode is _Basic_: `redirect=`, `removeparam=`, `csp=`, `permissions=`. They will be enforced when default mode is either _Optimal_ or _Complete_.
+
+For instance, this explains why the rule count of _AdGuard URL Tracking Protection_ is zero in _Basic_ mode, since the whole ruleset consists of `removeparam=` filters.
