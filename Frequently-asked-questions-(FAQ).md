@@ -10,6 +10,7 @@ uBOL = uBlock Origin Lite.
 - [Is uBOL more efficient CPU- and memory-wise than uBO?](#is-ubol-more-efficient-cpu--and-memory-wise-than-ubo)
 - [Filtering capabilities which can't be ported to MV3](#filtering-capabilities-which-cant-be-ported-to-mv3)
 - [Filtering capabilities which can't enforced without broad read/modify permissions](#filtering-capabilities-which-cant-enforced-without-broad-readmodify-permissions)
+- [When do filter lists update?](#when-do-filter-lists-update)
 
 ---
 
@@ -49,3 +50,11 @@ The following filter options can't be translated into DNR rules:
 The following [modifier filter options](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#modifier-filters) can't be enforced without broad read/modify permissions, i.e. when default mode is _Basic_: `redirect=`, `removeparam=`, `csp=`, `permissions=`. They will be enforced when default mode is either _Optimal_ or _Complete_.
 
 For instance, this explains why the rule count of _AdGuard URL Tracking Protection_ is zero in _Basic_ mode, since the whole ruleset consists of `removeparam=` filters.
+
+---
+
+### When do filter lists update?
+
+When the extension updates to a new version.
+
+There are no filter lists proper in uBOL. There are declarative rulesets and scripts which are the results of compiling filter lists when the extension package is generated. Those declarative rulesets and scripts are updated only when the extension itself updates. As a result, uBOL never makes network requests to any remote servers.
