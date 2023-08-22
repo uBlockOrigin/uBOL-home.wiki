@@ -11,7 +11,7 @@ uBOL = uBlock Origin Lite.
 - [Filtering capabilities which can't be ported to MV3](#filtering-capabilities-which-cant-be-ported-to-mv3)
 - [Filtering capabilities which can't enforced without broad read/modify permissions](#filtering-capabilities-which-cant-enforced-without-broad-readmodify-permissions)
 - [When do filter lists update?](#when-do-filter-lists-update)
-- [Is the limit on DNR rules an issue?](#is-the-limit-on-dnr-rules-an-issue)
+- [Is the limit on maximum number of DNR rules an issue?](#is-the-limit-on-maximum-number-of-dnr-rules-an-issue)
 
 ---
 
@@ -62,7 +62,7 @@ There are no filter lists proper in uBOL. There are declarative rulesets and scr
 
 ---
 
-### Is the limit on DNR rules an issue?
+### Is the limit on maximum number of DNR rules an issue?
 
 Not really at this point. Special attention has been given to generate the smallest amount of rules when compiling filter lists into rulesets at extension build time.
 
