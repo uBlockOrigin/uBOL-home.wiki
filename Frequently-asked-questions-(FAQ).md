@@ -7,7 +7,7 @@ uBOL = uBlock Origin Lite.
 
 ---
 
-- [Is uBOL more efficient CPU- and memory-wise than uBO?]()
+- [Is uBOL more efficient CPU- and memory-wise than uBO?](#is-ubol-more-efficient-cpu--and-memory-wise-than-ubo)
 - [Filtering capabilities which can't be ported to MV3](#filtering-capabilities-which-cant-be-ported-to-mv3)
 - [Filtering capabilities which can't enforced without broad read/modify permissions](#filtering-capabilities-which-cant-enforced-without-broad-readmodify-permissions)
 
