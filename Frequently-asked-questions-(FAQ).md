@@ -70,4 +70,4 @@ The current limit imposed by the various implementation is [30K](https://develop
 
 The default ruleset in uBOL hovers around 17K when using _Optimal_ or _Complete_ mode (less in _Basic_ mode).
 
-When also enabling all _Annoyances_ rulesets, three _Miscellaneous_ rulesets, and one large regional ruleset, the total number of DNR rules is still under 30K. At that point the issue becomes more the limit on the [maximum number of enabled rulesets](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/MAX_NUMBER_OF_ENABLED_STATIC_RULESETS), which is currently 10 at time of writing.
+When also enabling all five _Annoyances_ rulesets, three _Miscellaneous_ rulesets, and one large regional ruleset, the total number of DNR rules is still under 30K. At that point the issue becomes more the limit on the [maximum number of enabled rulesets](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/MAX_NUMBER_OF_ENABLED_STATIC_RULESETS), which is currently 10 at time of writing.
