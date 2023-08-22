@@ -7,11 +7,30 @@ uBOL = uBlock Origin Lite.
 
 ---
 
+- [If I install uBOL, will I see a difference with uBO?]()
 - [Is uBOL more efficient CPU- and memory-wise than uBO?](#is-ubol-more-efficient-cpu--and-memory-wise-than-ubo)
 - [Filtering capabilities which can't be ported to MV3](#filtering-capabilities-which-cant-be-ported-to-mv3)
 - [Filtering capabilities which can't enforced without broad read/modify permissions](#filtering-capabilities-which-cant-enforced-without-broad-readmodify-permissions)
 - [When do filter lists update?](#when-do-filter-lists-update)
 - [Is the limit on maximum number of DNR rules an issue?](#is-the-limit-on-maximum-number-of-dnr-rules-an-issue)
+
+---
+
+### If I install uBOL, will I see a difference with uBO?
+
+Depends on:
+
+- Websites you visit
+- How you configured uBO
+- How you configured uBOL
+
+In short, only you can tell.
+
+It's very possible that the sites you visit do not require any of the [filtering capabilities specific to uBO](#filtering-capabilities-which-cant-be-ported-to-mv3), in which case you won't see a difference.
+
+Also, mind that by default there is no cosmetic filtering or scriptlet injection in uBOL, while these occur by default in uBO. In uBOL, you will have to raise the blocking mode to either _Optimal_ or _Complete_ to benefit cosmetic filtering and scriptlet injection.
+
+Furthermore, uBOL requires the default mode to be _Optimal_ or _Complete_ for some advanced filtering options to take effect, while they are enabled by default in uBO (see [_Filtering capabilities which can't enforced without broad read/modify permissions_](#filtering-capabilities-which-cant-enforced-without-broad-readmodify-permissions)).
 
 ---
 
