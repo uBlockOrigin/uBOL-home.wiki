@@ -26,4 +26,6 @@ The following filter options can't be translated into DNR rules:
 - [`redirect-rule=`](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#redirect-rule): the DNR API does not support redirect-if-blocked concept
 - Regex-based [`removeparam=`](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#removeparam) modifier filter options
 - Exceptions for [all modifier filter options](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#modifier-filters) are not possible
-- [CNAME-uncloaking](https://en.wikipedia.org/wiki/UBlock_Origin#CNAME-uncloaking_third-party_trackers_in_Firefox): Up to each DNR implementation; no DNR implementation supports this capability at time of writing
+
+
+[CNAME-uncloaking](https://en.wikipedia.org/wiki/UBlock_Origin#CNAME-uncloaking_third-party_trackers_in_Firefox) is up to each DNR implementation; no DNR implementation supports this capability at time of writing.
