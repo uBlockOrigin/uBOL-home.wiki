@@ -18,7 +18,7 @@ uBOL = uBlock Origin Lite.
 
 ### If I install uBOL, will I see a difference with uBO?
 
-Depends on:
+Maybe. Maybe not. It depends on:
 
 - Websites you visit
 - How you configured uBO
