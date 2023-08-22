@@ -11,6 +11,7 @@ uBOL = uBlock Origin Lite.
 - [Filtering capabilities which can't be ported to MV3](#filtering-capabilities-which-cant-be-ported-to-mv3)
 - [Filtering capabilities which can't enforced without broad read/modify permissions](#filtering-capabilities-which-cant-enforced-without-broad-readmodify-permissions)
 - [When do filter lists update?](#when-do-filter-lists-update)
+- [Is the limit on DNR rules an issue?](#is-the-limit-on-dnr-rules-an-issue)
 
 ---
 
@@ -58,3 +59,15 @@ For instance, this explains why the rule count of _AdGuard URL Tracking Protecti
 When the extension updates to a new version.
 
 There are no filter lists proper in uBOL. There are declarative rulesets and scripts which are the results of compiling filter lists when the extension package is generated. Those declarative rulesets and scripts are updated only when the extension itself updates. As a result, uBOL never makes network requests to any remote servers.
+
+---
+
+### Is the limit on DNR rules an issue?
+
+Not really at this point. Special attention has been given to generate the smallest amount of rules when compiling filter lists into rulesets at extension build time.
+
+The current limit imposed by the various implementation is [30K](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/GUARANTEED_MINIMUM_STATIC_RULES).
+
+The default ruleset in uBOL hovers around 17K when using _Optimal_ or _Complete_ mode (less in _Basic_ mode).
+
+When also enabling all _Annoyances_ rulesets, three _Miscellaneous_ rulesets, and one large regional ruleset, the total number of DNR rules is still under 30K. At that point the issue becomes more the limit on the [maximum number of enabled rulesets](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/MAX_NUMBER_OF_ENABLED_STATIC_RULESETS), which is currently 10 at time of writing.
