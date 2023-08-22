@@ -5,9 +5,9 @@ Under construction
 uBO = uBlock Origin.
 uBOL = uBlock Origin Lite.
 
-- [Which filtering capabilities can't be ported to MV3](#which-filtering-capabilities-cant-be-ported-to-mv3)
+- [Filtering capabilities which can't be ported to MV3](#filtering-capabilities-which-cant-be-ported-to-mv3)
 
-### Which filtering capabilities can't be ported to MV3
+### Filtering capabilities which can't be ported to MV3
 
 Because the [declarativeNetRequest API](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest) does not support the ability to enforce rules according to the top context, i.e. the URL in the address bar, the following capabilities can't be supported:
 
