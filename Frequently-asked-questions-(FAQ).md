@@ -35,6 +35,8 @@ The following filter options can't be translated into DNR rules:
 
 [CNAME-uncloaking](https://en.wikipedia.org/wiki/UBlock_Origin#CNAME-uncloaking_third-party_trackers_in_Firefox) is up to each DNR implementation; no DNR implementation supports this capability at time of writing.
 
+---
+
 ### Filtering capabilities which can't enforced without broad read/modify permissions
 
 The following [modifier filter options](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#modifier-filters) can't be enforced without broad read/modify permissions, i.e. when default mode is _Basic_: `redirect=`, `removeparam=`, `csp=`, `permissions=`. They will be enforced when default mode is either _Optimal_ or _Complete_.
