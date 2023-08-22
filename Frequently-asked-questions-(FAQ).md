@@ -7,8 +7,15 @@ uBOL = uBlock Origin Lite.
 
 ---
 
+- [Is uBOL more efficient CPU- and memory-wise than uBO?]()
 - [Filtering capabilities which can't be ported to MV3](#filtering-capabilities-which-cant-be-ported-to-mv3)
 - [Filtering capabilities which can't enforced without broad read/modify permissions](#filtering-capabilities-which-cant-enforced-without-broad-readmodify-permissions)
+
+---
+
+### Is uBOL more efficient CPU- and memory-wise than uBO?
+
+In truth, only benchmarks with proper methodology can really answer that question, otherwise it's all speculations. Given the difference between MV2 and MV3 extensions, a proper methodology would require to measure overall CPU and memory usage when loading actual webpages from real websites when both extensions are configured to act in a similar way.
 
 ---
 
