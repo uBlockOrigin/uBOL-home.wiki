@@ -12,7 +12,7 @@ uBOL = uBlock Origin Lite.
 Because the [declarativeNetRequest API](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest) does not support the ability to enforce rules according to the top context, i.e. the URL in the address bar, the following capabilities can't be supported:
 
 - [No remote fonts](https://github.com/gorhill/uBlock/wiki/Per-site-switches#no-remote-fonts) and [no scripting](https://github.com/gorhill/uBlock/wiki/Per-site-switches#no-scripting) per-site switches
-- [Dynamic filtering](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering)
+- [Dynamic filtering](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering:-quick-guide)
 - [Dynamic URL filtering](https://github.com/gorhill/uBlock/wiki/Dynamic-URL-filtering)
 
 The declarativeNetRequest API does not allow to filter according to the content of response headers, thus not possible:
