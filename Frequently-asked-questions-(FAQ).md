@@ -42,7 +42,7 @@ In truth, only benchmarks with proper methodology can really answer that questio
 
 Notes:
 
-At the moment, Firefox's implementation of declarativeNetRequest API [is JavaScript-based](https://searchfox.org/mozilla-central/source/toolkit/components/extensions/ExtensionDNR.sys.mjs) and does not appear to be particularly optimized.
+At the moment, Firefox's implementation of declarativeNetRequest API [is JavaScript-based](https://searchfox.org/mozilla-central/source/toolkit/components/extensions/ExtensionDNR.sys.mjs) and does not appear to be particularly optimized. Chromium's implementation is [C++-based](https://source.chromium.org/chromium/chromium/src/+/main:extensions/browser/api/declarative_net_request/).
 
 Keep in mind that uBO's own JavaScript-based filtering engine has been measured to be faster than a well-known Rust-based filtering engine.
 
