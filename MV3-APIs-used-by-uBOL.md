@@ -20,6 +20,9 @@ priority | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 **declarativeNetRequest.RuleAction** |  Chromium | Firefox | Safari  |
 responseHeaders | :white_check_mark: | :white_check_mark: | :x: |
  &nbsp; |   |   |   |
+**declarativeNetRequest.Redirect** |  Chromium | Firefox | Safari  |
+transform | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+ &nbsp; |   |   |   |
 **declarativeNetRequest.RuleCondition** |  Chromium | Firefox | Safari  |
 domainType | :white_check_mark: | :x: | ? |
 initiatorDomains | :white_check_mark: | :white_check_mark: | ? |
@@ -29,6 +32,8 @@ excludedRequestDomains | :white_check_mark: | :white_check_mark: | :construction
 requestMethods | :white_check_mark: | :white_check_mark: | :x: |
 excludedRequestMethods | :white_check_mark: | :white_check_mark: | :x: |
 isUrlFilterCaseSensitive | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+urlFilter | :white_check_mark: | :white_check_mark: | ? |
+regexFilter | :white_check_mark: | :white_check_mark: | ? |
  &nbsp; |   |   |   |
 **i18n** |  Chromium | Firefox | Safari  |
 getUILanguage | :white_check_mark: | :white_check_mark: | :white_check_mark: |
