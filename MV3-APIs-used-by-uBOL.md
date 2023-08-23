@@ -21,6 +21,7 @@ priority | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 responseHeaders | :white_check_mark: | :white_check_mark: | :x: |
  &nbsp; |   |   |   |
 **declarativeNetRequest.RuleCondition** |  Chromium | Firefox | Safari  |
+domainType | :white_check_mark: | :x: | ? |
 initiatorDomains | :white_check_mark: | :white_check_mark: | ? |
 excludedInitiatorDomains | :white_check_mark: | :white_check_mark: | :x: |
 requestDomains | :white_check_mark: | :white_check_mark: | :white_check_mark: |
