@@ -70,7 +70,7 @@ The following filter options can't be translated into DNR rules:
 
 ---
 
-### Filtering capabilities which can't enforced without broad read/modify permissions
+### Filtering capabilities which can't be enforced without broad read/modify permissions
 
 The following [modifier filter options](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#modifier-filters) can't be enforced without broad read/modify permissions, i.e. when default mode is _Basic_: `redirect=`, `removeparam=`, `csp=`, `permissions=`. They will be enforced when default mode is either _Optimal_ or _Complete_.
 
