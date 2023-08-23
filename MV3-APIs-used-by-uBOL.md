@@ -1,3 +1,5 @@
+[As per MDN](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API).
+
 APIs |  |  |  |
 --   |:-----:|:-----:|:-----:|
 **declarativeNetRequest** |  chromium | firefox | safari  |
@@ -12,6 +14,20 @@ updateDynamicRules | :white_check_mark: | :white_check_mark: | :white_check_mark
 updateEnabledRulesets | :white_check_mark: | :white_check_mark: | :white_check_mark: |
  &nbsp; |   |   |   |
 **declarativeNetRequest.Rule** |  Chromium | Firefox | Safari  |
+id | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+priority | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+ &nbsp; |   |   |   |
+**declarativeNetRequest.RuleAction** |  Chromium | Firefox | Safari  |
+responseHeaders | :white_check_mark: | :white_check_mark: | :x: |
+ &nbsp; |   |   |   |
+**declarativeNetRequest.RuleCondition** |  Chromium | Firefox | Safari  |
+initiatorDomains | :white_check_mark: | :white_check_mark: | ? |
+excludedInitiatorDomains | :white_check_mark: | :white_check_mark: | :x: |
+requestDomains | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+excludedRequestDomains | :white_check_mark: | :white_check_mark: | :construction: |
+requestMethods | :white_check_mark: | :white_check_mark: | :x: |
+excludedRequestMethods | :white_check_mark: | :white_check_mark: | :x: |
+isUrlFilterCaseSensitive | :white_check_mark: | :white_check_mark: | :white_check_mark: |
  &nbsp; |   |   |   |
 **i18n** |  Chromium | Firefox | Safari  |
 getUILanguage | :white_check_mark: | :white_check_mark: | :white_check_mark: |
