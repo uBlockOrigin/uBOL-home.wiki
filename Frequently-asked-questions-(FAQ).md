@@ -45,6 +45,7 @@ Notes:
 At the moment, Firefox's implementation of declarativeNetRequest API [is JavaScript-based](https://searchfox.org/mozilla-central/source/toolkit/components/extensions/ExtensionDNR.sys.mjs) and does not appear to be particularly optimized.
 
 Keep in mind that uBO's own JavaScript-based filtering engine has been measured to be faster than a well-known Rust-based filtering engine.
+
 </sub>
 
 ---
