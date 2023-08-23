@@ -38,15 +38,9 @@ Furthermore, uBOL requires the default mode to be _Optimal_ or _Complete_ for so
 
 In truth, only benchmarks with proper methodology can really answer that question, otherwise it's all speculations. Given the difference between MV2 and MV3 extensions, a proper methodology would require to measure overall CPU and memory usage when loading actual webpages from real websites when both extensions are configured to act in a similar way.
 
-<sub>
-
-Notes:
-
 At the moment, Firefox's implementation of declarativeNetRequest API [is JavaScript-based](https://searchfox.org/mozilla-central/source/toolkit/components/extensions/ExtensionDNR.sys.mjs) and does not appear to be particularly optimized. Chromium's implementation is [C++-based](https://source.chromium.org/chromium/chromium/src/+/main:extensions/browser/api/declarative_net_request/).
 
 Keep in mind that uBO's own JavaScript-based filtering engine has been measured to be faster than a well-known Rust-based filtering engine.
-
-</sub>
 
 ---
 
