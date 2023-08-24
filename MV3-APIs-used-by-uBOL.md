@@ -12,17 +12,17 @@ isRegexSupported |  |  |  |
 setExtensionActionOptions |  | :x: |  |
 updateDynamicRules |  |  |  |
 updateEnabledRulesets |  |  |  |
- &nbsp; |   |   |   |
+ |   |   |   |
 **declarativeNetRequest.Rule** |  Chromium | Firefox | Safari  |
 id |  |  |  |
 priority |  |  |  |
- &nbsp; |   |   |   |
+ |   |   |   |
 **declarativeNetRequest.RuleAction** |  Chromium | Firefox | Safari  |
 responseHeaders |  |  | :x: |
- &nbsp; |   |   |   |
+ |   |   |   |
 **declarativeNetRequest.Redirect** |  Chromium | Firefox | Safari  |
 transform |  |  |  |
- &nbsp; |   |   |   |
+ |   |   |   |
 **declarativeNetRequest.RuleCondition** |  Chromium | Firefox | Safari  |
 domainType |  | :x: | ? |
 initiatorDomains |  |  | ? |
@@ -34,34 +34,34 @@ excludedRequestMethods |  |  | :x: |
 isUrlFilterCaseSensitive |  |  |  |
 urlFilter |  |  | ? |
 regexFilter |  |  | ? |
- &nbsp; |   |   |   |
+ |   |   |   |
 **i18n** |  Chromium | Firefox | Safari  |
 getUILanguage |  |  |  |
- &nbsp; |   |   |   |
+ |   |   |   |
 **permissions** |  Chromium | Firefox | Safari  |
 contains |  |  |  |
 getAll |  |  |  |
 onRemoved |  |  |  |
 remove |  |  |  |
 request |  |  |  |
- &nbsp; |   |   |   |
+ |   |   |   |
 **runtime** |  Chromium | Firefox | Safari  |
 getManifest |  |  |  |
 getURL |  |  |  |
 onMessage |  |  |  |
 openOptionsPage |  |  |  |
 sendMessage |  |  |  |
- &nbsp; |   |   |   |
+ |   |   |   |
 **scripting** |   Chromium | Firefox | Safari   |
 getRegisteredContentScripts |  |  |  |
 insertCSS |  |  |  |
 registerContentScripts |  |  |  |
 unregisterContentScripts |  |  |  |
- &nbsp; |   |   |   |
+ |   |   |   |
 **storage** |   Chromium | Firefox | Safari   |
 local |  |  |  |
 session |  |  |  |
- &nbsp; |   |   |   |
+ |   |   |   |
 **tabs** |   Chromium | Firefox | Safari   |
 query |  |  |  |
 reload |  |  |  |
