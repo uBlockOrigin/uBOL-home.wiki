@@ -9,7 +9,7 @@ APIs |  |  |  |
 [getDynamicRules](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/getDynamicRules) |  |  |  |
 [getEnabledRulesets](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/getEnabledRulesets) |  |  |  |
 [isRegexSupported](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/isRegexSupported) |  |  |  |
-[setExtensionActionOptions](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/setExtensionActionOptions) |  | :x: |  |
+[[setExtensionActionOptions](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/setExtensionActionOptions)] |  | :x: |  |
 [updateDynamicRules](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/updateDynamicRules) |  |  |  |
 [updateEnabledRulesets](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/updateEnabledRulesets) |  |  |  |
  |   |   |   |
@@ -62,6 +62,7 @@ unregisterContentScripts |  |  |  |
  |   |   |   |
 **storage** |   Chromium | Firefox | Safari   |
 local |  |  |  |
+[managed] |  |  | :x: |
 session |  |  |  |
  |   |   |   |
 **tabs** |   Chromium | Firefox | Safari   |
