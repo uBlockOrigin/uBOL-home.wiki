@@ -57,8 +57,8 @@ getRegisteredContentScripts |  |  |  |
 insertCSS |  |  |  |
 registerContentScripts |  |  |  |
 unregisterContentScripts |  |  |  |
-[ISOLATED](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/scripting/ExecutionWorld) |  |  |  |
-[MAIN](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/scripting/ExecutionWorld) |  | :x: |  |
+[ISOLATED](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/scripting/ExecutionWorld) |  |  | ? |
+[MAIN](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/scripting/ExecutionWorld) |  | :x: | ? |
  |   |   |   |
 **storage** |   Chromium | Firefox | Safari   |
 local |  |  |  |
