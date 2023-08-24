@@ -1,4 +1,4 @@
-[As per MDN](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API).
+[As per MDN](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API). To be completed.
 
 APIs |  |  |  |
 --   |:-----:|:-----:|:-----:|
