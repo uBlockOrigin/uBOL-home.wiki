@@ -13,9 +13,6 @@ APIs |  |  |  |
 [updateDynamicRules](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/updateDynamicRules) |  |  |  |
 [updateEnabledRulesets](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/updateEnabledRulesets) |  |  |  |
  |   |   |   |
-[**declarativeNetRequest.ModifyHeaderInfo**](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/ModifyHeaderInfo) |  Chromium | Firefox | Safari  |
-append |  |  |  |
- |   |   |   |
 **[declarativeNetRequest.Rule](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/Rule)** |  Chromium | Firefox | Safari  |
 id |  |  |  |
 priority |  |  |  |
@@ -23,8 +20,12 @@ priority |  |  |  |
 **declarativeNetRequest.RuleAction** |  Chromium | Firefox | Safari  |
 responseHeaders |  |  | :x: |
  |   |   |   |
+[**declarativeNetRequest.ModifyHeaderInfo**](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/ModifyHeaderInfo) |  Chromium | Firefox | Safari  |
+responseHeaders.operation/append |  |  |  |
+ |   |   |   |
 **declarativeNetRequest.Redirect** |  Chromium | Firefox | Safari  |
-transform |  |  |  |
+extensionPath |  |  |  |
+transform.queryTransform.removeParams |  |  |  |
  |   |   |   |
 **declarativeNetRequest.RuleCondition** |  Chromium | Firefox | Safari  |
 domainType |  | :x: | ? |
