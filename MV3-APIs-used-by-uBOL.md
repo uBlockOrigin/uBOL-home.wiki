@@ -3,11 +3,11 @@
 APIs |  |  |  |
 --   |:-----:|:-----:|:-----:|
 **declarativeNetRequest** |  chromium | firefox | safari  |
-MAX_NUMBER_OF_DYNAMIC_AND_SESSION_RULES |  |  |  |
-MAX_NUMBER_OF_ENABLED_STATIC_RULESETS |  |  | :construction: |
-getAvailableStaticRuleCount |  |  | :x: |
-getDynamicRules |  |  |  |
-getEnabledRulesets |  |  |  |
+[MAX_NUMBER_OF_DYNAMIC_AND_SESSION_RULES](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/MAX_NUMBER_OF_DYNAMIC_AND_SESSION_RULES) |  |  |  |
+[MAX_NUMBER_OF_ENABLED_STATIC_RULESETS](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/MAX_NUMBER_OF_ENABLED_STATIC_RULESETS) |  |  | :construction: |
+[getAvailableStaticRuleCount](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/getAvailableStaticRuleCount) |  |  | :x: |
+[getDynamicRules](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/getDynamicRules) |  |  |  |
+[getEnabledRulesets](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/getEnabledRulesets) |  |  |  |
 isRegexSupported |  |  |  |
 setExtensionActionOptions |  | :x: |  |
 updateDynamicRules |  |  |  |
