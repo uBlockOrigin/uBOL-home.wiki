@@ -13,6 +13,9 @@ APIs |  |  |  |
 [updateDynamicRules](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/updateDynamicRules) |  |  |  |
 [updateEnabledRulesets](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/updateEnabledRulesets) |  |  |  |
  |   |   |   |
+[**declarativeNetRequest.ModifyHeaderInfo**](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/ModifyHeaderInfo) |  Chromium | Firefox | Safari  |
+append |  |  |  |
+ |   |   |   |
 **[declarativeNetRequest.Rule](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/Rule)** |  Chromium | Firefox | Safari  |
 id |  |  |  |
 priority |  |  |  |
