@@ -2,18 +2,18 @@
 
 APIs |  |  |  |
 --   |:-----:|:-----:|:-----:|
-**declarativeNetRequest** |  chromium | firefox | safari  |
+**[declarativeNetRequest](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest)** |  chromium | firefox | safari  |
 [MAX_NUMBER_OF_DYNAMIC_AND_SESSION_RULES](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/MAX_NUMBER_OF_DYNAMIC_AND_SESSION_RULES) |  |  |  |
 [MAX_NUMBER_OF_ENABLED_STATIC_RULESETS](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/MAX_NUMBER_OF_ENABLED_STATIC_RULESETS) |  |  | :construction: |
 [getAvailableStaticRuleCount](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/getAvailableStaticRuleCount) |  |  | :x: |
 [getDynamicRules](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/getDynamicRules) |  |  |  |
 [getEnabledRulesets](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/getEnabledRulesets) |  |  |  |
-isRegexSupported |  |  |  |
-setExtensionActionOptions |  | :x: |  |
-updateDynamicRules |  |  |  |
-updateEnabledRulesets |  |  |  |
+[isRegexSupported](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/isRegexSupported) |  |  |  |
+[setExtensionActionOptions](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/setExtensionActionOptions) |  | :x: |  |
+[updateDynamicRules](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/updateDynamicRules) |  |  |  |
+[updateEnabledRulesets](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/updateEnabledRulesets) |  |  |  |
  |   |   |   |
-**declarativeNetRequest.Rule** |  Chromium | Firefox | Safari  |
+**[declarativeNetRequest.Rule](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/Rule)** |  Chromium | Firefox | Safari  |
 id |  |  |  |
 priority |  |  |  |
  |   |   |   |
