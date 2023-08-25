@@ -47,7 +47,7 @@ contains |  |  |  |
 getAll |  |  |  |
 onRemoved |  |  |  |
 remove |  |  |  |
-request |  | observation:<br>not working |  |
+request |  | Firefox for Android:<br>not working |  |
  |   |   |   |
 **runtime** |  Chromium | Firefox | Safari  |
 getManifest |  |  |  |
