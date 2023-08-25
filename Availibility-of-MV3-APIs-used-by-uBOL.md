@@ -42,12 +42,12 @@ regexFilter |  |  | ? |
 **i18n** |  Chromium | Firefox | Safari  |
 getUILanguage |  |  |  |
  |   |   |   |
-**permissions** |  Chromium | Firefox | Safari  |
+[**permissions**](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/permissions) |  Chromium | Firefox | Safari  |
 contains |  |  |  |
 getAll |  |  |  |
 onRemoved |  |  |  |
 remove |  |  |  |
-request |  |  |  |
+request |  | observation:<br>not working |  |
  |   |   |   |
 **runtime** |  Chromium | Firefox | Safari  |
 getManifest |  |  |  |
