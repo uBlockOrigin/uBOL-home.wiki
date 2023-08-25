@@ -43,11 +43,11 @@ regexFilter |  |  | ? |
 getUILanguage |  |  |  |
  |   |   |   |
 [**permissions**](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/permissions) |  Chromium | Firefox | Safari  |
-contains |  |  |  |
-getAll |  |  |  |
-onRemoved |  |  |  |
-remove |  |  |  |
-request |  | Firefox for Android:<br>not working |  |
+[contains](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/permissions/contains) |  |  |  |
+[getAll](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/permissions/getAll) |  |  |  |
+[onRemoved](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/permissions/onRemoved) |  |  |  |
+[remove](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/permissions/remove) |  |  |  |
+[request](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/permissions/request) |  | Firefox for Android:<br>not working |  |
  |   |   |   |
 **runtime** |  Chromium | Firefox | Safari  |
 getManifest |  |  |  |
