@@ -30,7 +30,7 @@ It's very possible that the sites you visit do not require any of the [filtering
 
 Also, mind that by default there is no cosmetic filtering or scriptlet injection in uBOL ([webextensions #362](https://github.com/w3c/webextensions/issues/362)), while these occur by default in uBO. In uBOL, you will have to raise the blocking mode to either _Optimal_ or _Complete_ to benefit from cosmetic filtering and scriptlet injection.
 
-Furthermore, uBOL requires the default mode to be _Optimal_ or _Complete_ for some advanced filtering capabilities to take effect, while they are enabled by default in uBO (see [_Filtering capabilities which can't enforced without broad read/modify permissions_](#filtering-capabilities-which-cant-enforced-without-broad-readmodify-permissions)).
+Furthermore, uBOL requires the default mode to be _Optimal_ or _Complete_ for some advanced filtering capabilities to take effect, while they are enabled by default in uBO (see [_Filtering capabilities which can't be enforced without broad read/modify permissions_](#filtering-capabilities-which-cant-enforced-without-broad-readmodify-permissions)).
 
 ---
 
