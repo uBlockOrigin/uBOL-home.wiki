@@ -47,7 +47,7 @@ getUILanguage |  |  |  |
 [getAll](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/permissions/getAll) |  |  |  |
 [onRemoved](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/permissions/onRemoved) |  |  |  |
 [remove](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/permissions/remove) |  |  |  |
-[request](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/permissions/request) |  | Firefox for Android:<br>not working |  |
+[request](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/permissions/request) |  | Firefox for Android:<br>[not working](https://bugzilla.mozilla.org/show_bug.cgi?id=1810047) |  |
  |   |   |   |
 **runtime** |  Chromium | Firefox | Safari  |
 getManifest |  |  |  |
