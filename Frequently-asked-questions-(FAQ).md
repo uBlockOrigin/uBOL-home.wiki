@@ -66,7 +66,7 @@ The following filter options can't be translated into DNR rules:
 - Exceptions for [all modifier filter options](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#modifier-filters) are not possible
 - Many very useful regex-based filters used in uBO are not allowed, or are rejected by the DNR API ([webextensions #344](https://github.com/w3c/webextensions/issues/344))
 
-[CNAME-uncloaking](https://en.wikipedia.org/wiki/UBlock_Origin#CNAME-uncloaking_third-party_trackers_in_Firefox) is up to each DNR implementation; no DNR implementation supports this capability at time of writing.
+[CNAME-uncloaking](https://en.wikipedia.org/wiki/UBlock_Origin#CNAME-uncloaking_third-party_trackers_in_Firefox) is up to each DNR implementation; no DNR implementation supports this capability at the time of writing.
 
 ---
 
@@ -94,4 +94,4 @@ The current limit imposed by the various implementation is [30K](https://develop
 
 The default ruleset in uBOL hovers around 17K when using _Optimal_ or _Complete_ mode (less in _Basic_ mode).
 
-When also enabling all five _Annoyances_ rulesets, three _Miscellaneous_ rulesets, and one large regional ruleset, the total number of DNR rules is still under 30K. At that point the issue becomes more the limit on the [maximum number of enabled rulesets](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/MAX_NUMBER_OF_ENABLED_STATIC_RULESETS), which is currently 10 at time of writing ([webextensions #318](https://github.com/w3c/webextensions/issues/318)).
+When also enabling all five _Annoyances_ rulesets, three _Miscellaneous_ rulesets, and one large regional ruleset, the total number of DNR rules is still under 30K. At that point the issue becomes more the limit on the [maximum number of enabled rulesets](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/MAX_NUMBER_OF_ENABLED_STATIC_RULESETS), which is currently 10 at the time of writing ([webextensions #318](https://github.com/w3c/webextensions/issues/318)).
