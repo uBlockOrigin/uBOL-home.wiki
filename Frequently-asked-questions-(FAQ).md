@@ -90,7 +90,7 @@ There are no filter lists proper in uBOL. There are declarative rulesets and scr
 
 Not really at this point. Special attention has been given to generate the smallest amount of rules when compiling filter lists into rulesets at extension build time.
 
-The current limit imposed by the various implementation is [30K](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/GUARANTEED_MINIMUM_STATIC_RULES).
+The current limit imposed by the various implementations is [30K](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/GUARANTEED_MINIMUM_STATIC_RULES).
 
 The default ruleset in uBOL hovers around 17K when using _Optimal_ or _Complete_ mode (less in _Basic_ mode).
 
