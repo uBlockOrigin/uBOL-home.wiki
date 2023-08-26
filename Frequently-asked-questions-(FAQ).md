@@ -80,7 +80,7 @@ For instance, this explains why the rule count of _AdGuard URL Tracking Protecti
 
 ### When do filter lists update?
 
-When the extension updates to a new version.
+When the extension updates to a new version ([webextensions #112](https://github.com/w3c/webextensions/issues/112)).
 
 There are no filter lists proper in uBOL. There are declarative rulesets and scripts which are the results of compiling filter lists when the extension package is generated. Those declarative rulesets and scripts are updated only when the extension itself updates. As a result, uBOL never makes network requests to any remote servers.
 
