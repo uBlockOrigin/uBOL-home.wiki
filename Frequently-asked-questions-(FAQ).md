@@ -32,6 +32,8 @@ Also, mind that by default there is no cosmetic filtering or scriptlet injection
 
 Furthermore, uBOL requires the default mode to be _Optimal_ or _Complete_ for some advanced filtering capabilities to take effect, while they are enabled by default in uBO (see [_Filtering capabilities which can't be enforced without broad read/modify permissions_](#filtering-capabilities-which-cant-enforced-without-broad-readmodify-permissions)).
 
+Note that at time of writing, Firefox's DNR implementation does not yet support the `domainType` property (see [bugzilla 1797408](https://bugzilla.mozilla.org/show_bug.cgi?id=1797408)), which may cause website breakage.
+
 ---
 
 ### Is uBOL more efficient CPU- and memory-wise than uBO?
