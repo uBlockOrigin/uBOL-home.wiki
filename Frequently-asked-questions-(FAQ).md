@@ -86,6 +86,19 @@ When the extension updates to a new version ([webextensions #112](https://github
 
 There are no filter lists proper in uBOL. There are declarative rulesets and scripts which are the results of compiling filter lists when the extension package is generated. Those declarative rulesets and scripts are updated only when the extension itself updates. As a result, uBOL never makes network requests to any remote servers.
 
+<details><summary>More technical details</summary>
+<br>
+
+Injecting content scripts in a non-declarative way is unreliable in MV3 due to fact that extensions are really service workers which can be suspended at any time. By the time a service worker wakes up and proceed to inject the required content scripts through [scripting.executeScript API](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/scripting/executeScript), these content scripts might be unable to accomplish their duty when the webpage has already started loading.
+
+For an extension to be entirely declarative, it must package all the scripts to inject anywhere, the [scripting.registerContentScript API](https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/API/scripting/registerContentScripts) doesn't allow injecting code as string, the [content scripts must be part of the package](https://github.com/uBlockOrigin/uBOL-home/tree/main/chromium/rulesets/scripting).
+
+The [userScripts API](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/userScripts) does allow to inject code as string, but it's impractical as in Chromium-based browsers this requires [extra steps by the user to enable the API](https://developer.chrome.com/docs/extensions/reference/userScripts/#developer-mode-for-extension-users). In Firefox, the documentation for this API has the following note:
+
+> When using Manifest V3 or higher, use scripting.registerContentScripts() to register scripts
+
+</details>
+
 ---
 
 ### Is the limit on maximum number of DNR rules an issue?
