@@ -13,6 +13,7 @@ uBOL = uBlock Origin Lite.
 - [Filtering capabilities which can't enforced without broad read/modify permissions](#filtering-capabilities-which-cant-enforced-without-broad-readmodify-permissions)
 - [When do filter lists update?](#when-do-filter-lists-update)
 - [Is the limit on maximum number of DNR rules an issue?](#is-the-limit-on-maximum-number-of-dnr-rules-an-issue)
+- [What are the upsides of an MV3-based content blocker?](#what-are-the-upsides-of-an-mv3-based-content-blocker)
 
 ---
 
@@ -110,3 +111,9 @@ The current limit imposed by the various implementations is [30K](https://develo
 The default ruleset in uBOL hovers around 17K when using _Optimal_ or _Complete_ mode (less in _Basic_ mode).
 
 When also enabling all five _Annoyances_ rulesets, three _Miscellaneous_ rulesets, and one large regional ruleset, the total number of DNR rules is still under 30K. ~~At that point the issue becomes more the limit on the [maximum number of enabled rulesets](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/MAX_NUMBER_OF_ENABLED_STATIC_RULESETS), which is currently 10 at the time of writing ([webextensions #318](https://github.com/w3c/webextensions/issues/318)).~~
+
+---
+
+### What are the upsides of an MV3-based content blocker?
+
+For Chromium-based browsers specifically, MV3-based content blockers will properly filter at browser launch, which is not the case for MV2-based content blockers. Note though that this is not an issue for Firefox MV2-based content blockers, see [uBlock Origin works best on Firefox / Browser launch](https://github.com/gorhill/uBlock/wiki/uBlock-Origin-works-best-on-Firefox#browser-launch).
