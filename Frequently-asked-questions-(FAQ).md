@@ -5,8 +5,8 @@ uBOL = uBlock Origin Lite.
 
 ---
 
-- [Will uBO automatically transition to uBO in the Chrome Web Store?
-](#will-ubo-automatically-transition-to-ubo-in-the-chrome-web-store)
+- [Will uBO automatically transition to uBO Lite in the Chrome Web Store?
+](#will-ubo-automatically-transition-to-ubo-lite-in-the-chrome-web-store)
 - [If I install uBOL, will I see a difference with uBO?]()
 - [Is uBOL more efficient CPU- and memory-wise than uBO?](#is-ubol-more-efficient-cpu--and-memory-wise-than-ubo)
 - [Filtering capabilities which can't be ported to MV3](#filtering-capabilities-which-cant-be-ported-to-mv3)
