@@ -26,7 +26,7 @@ You will have to find an alternative to uBO before Google Chrome disables it for
 
 I consider uBO Lite to be too different from uBO to be an automatic replacement. You will have to explicitly find a replacement to uBO according to what you expect from a content blocker. uBO Lite may or may not fulfill your expectations.
 
-See [latest Google Chrome announcement](https://blog.chromium.org/2024/05/manifest-v2-phase-out-begins.html?m=1) regarding the phasing out of MV2 extensions.
+See [latest Google Chrome announcement](https://blog.chromium.org/2024/05/manifest-v2-phase-out-begins.html) regarding the phasing out of MV2 extensions.
 
 ---
 
