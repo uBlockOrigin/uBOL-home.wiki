@@ -44,6 +44,8 @@ At the moment, Firefox's implementation of declarativeNetRequest API is [JavaScr
 
 Keep in mind that uBO's own JavaScript-based filtering engine has been measured to be faster than a well-known Rust-based filtering engine.
 
+**Addendum:** A recent DebugBear benchmark started to shed a bit of light on performance comparison between MV2- and MV3-based content blockers, see <https://x.com/gorhill/status/1792648742752981086>.
+
 ---
 
 ### Filtering capabilities which can't be ported to MV3
