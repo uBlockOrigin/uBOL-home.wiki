@@ -1,7 +1,5 @@
 ## Frequently asked questions (FAQ)
 
-Under construction
-
 uBO = uBlock Origin.
 uBOL = uBlock Origin Lite.
 
@@ -14,6 +12,7 @@ uBOL = uBlock Origin Lite.
 - [When do filter lists update?](#when-do-filter-lists-update)
 - [Is the limit on maximum number of DNR rules an issue?](#is-the-limit-on-maximum-number-of-dnr-rules-an-issue)
 - [What are the upsides of an MV3-based content blocker?](#what-are-the-upsides-of-an-mv3-based-content-blocker)
+- [Is uBO Lite a bad faith attempt at converting uBO to MV3?](#is-ubo-lite-a-bad-faith-attempt-at-converting-ubo-to-mv3)
 
 ---
 
@@ -117,3 +116,48 @@ When also enabling all five _Annoyances_ rulesets, three _Miscellaneous_ ruleset
 ### What are the upsides of an MV3-based content blocker?
 
 For Chromium-based browsers specifically, MV3-based content blockers will properly filter at browser launch, which is not the case for MV2-based content blockers. Note though that this is not an issue for Firefox MV2-based content blockers, see [uBlock Origin works best on Firefox / Browser launch](https://github.com/gorhill/uBlock/wiki/uBlock-Origin-works-best-on-Firefox#browser-launch).
+
+---
+
+### Is uBO Lite a bad faith attempt at converting uBO to MV3?
+
+<sup>See <https://news.ycombinator.com/item?id=40533085></sup>
+
+No.
+
+My goal with uBO Lite is a **reliable** and **efficient** MV3-compliant content blocker, leveraging the filter lists used by uBO. I am satisfied that I fulfilled that goal by ensuring uBO Lite was entirely declarative -- though at the cost of limitations beyond those intrinsic to MV3.
+
+**Reliability**: Being entirely declarative, uBO Lite's service worker is not required to initiate DNR-, cosmetic-, or scriptlet-based filtering in a timely manner.
+
+As a result, uBO Lite reliably filters at browser launch, or when navigating to new webpages while its service worker is suspended. This can't be achieved without uBO Lite's declarative approach. Example:
+
+<details><summary>ABP 4.1 (MV3-compliant): fails to filter properly at browser launch</summary>
+
+https://github.com/uBlockOrigin/uBOL-home/assets/585534/fa9e57b0-602d-4bc9-897a-9ad5c703ed97
+
+</details>
+
+<details><summary>uBO Lite 2024.5.29.835: filters properly at browser launch</summary>
+
+https://github.com/uBlockOrigin/uBOL-home/assets/585534/1ec7124e-37e8-4361-ab74-d83c559bb556
+
+</details>
+
+**Efficiency**: uBO Lite being entirely declarative means it's service worker is lightweight and initialize optimally when activated.
+
+Non-declarative MV3-based content blockers will suffer unreliable filtering when their service worker has been suspended, since waking up a service worker requires a lot of initialization work and delays time-critical filtering abilities. Such content blocker may end up using trickery to force their service worker to always be up and running.
+
+For instance, ABP 4.1 uses such trick to keep its service worker alive and ready to act: the service worker is force-restarted each time it is terminated by the browser, so every 30 seconds when the browser is idle. Despite using this trick, there is still no guarantee reliable filtering will occur should timely filtering be required just as when the service worker is being woken up (all event handlers are non-blocking in MV3).
+
+<details><summary>Task manager: ABP 4.1 vs. uBO Lite 2024.5.29.835</summary>
+
+This is a capture of Chromium's task manager at browser launch.
+
+- uBOL: `Service Worker: chrome-extension://jifpbecc...` entry
+- ABP: `Service Worker: chrome-extension://cfhdojbk...` entry. Notice the peaks in CPU and memory usage every 30 seconds. 
+
+https://github.com/uBlockOrigin/uBOL-home/assets/585534/533ae329-9cf8-43f2-b5c0-2ef2ff2b25d2
+
+</details>
+
+The choice of being entirely declarative for the sake of reliability and efficiency meant sacrificing being able to create custom filters, hence the "Lite" in uBO Lite: it's not meant as an MV3-compliant version of uBO, it's meant as a reliable Lite version of uBO, suitable for those who used uBO in an install-and-forget manner.
