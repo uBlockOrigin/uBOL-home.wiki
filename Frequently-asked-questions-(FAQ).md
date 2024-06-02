@@ -5,6 +5,8 @@ uBOL = uBlock Origin Lite.
 
 ---
 
+- [Will uBO automatically transition to uBO in the Chrome Web Store?
+](#will-ubo-automatically-transition-to-ubo-in-the-chrome-web-store)
 - [If I install uBOL, will I see a difference with uBO?]()
 - [Is uBOL more efficient CPU- and memory-wise than uBO?](#is-ubol-more-efficient-cpu--and-memory-wise-than-ubo)
 - [Filtering capabilities which can't be ported to MV3](#filtering-capabilities-which-cant-be-ported-to-mv3)
@@ -13,6 +15,18 @@ uBOL = uBlock Origin Lite.
 - [Is the limit on maximum number of DNR rules an issue?](#is-the-limit-on-maximum-number-of-dnr-rules-an-issue)
 - [What are the upsides of an MV3-based content blocker?](#what-are-the-upsides-of-an-mv3-based-content-blocker)
 - [Is uBO Lite a bad faith attempt at converting uBO to MV3?](#is-ubo-lite-a-bad-faith-attempt-at-converting-ubo-to-mv3)
+
+---
+
+### Will uBO automatically transition to uBO in the Chrome Web Store?
+
+No.
+
+People will have to find an alternative to uBO before Google Chrome disables it for good.
+
+I consider uBO Lite to be too different from uBO to be an automatic replacement. People will have to explicitly find a replacement to uBO according to what they expect from a content blocker.
+
+See [latest Google Chrome announcement](https://blog.chromium.org/2024/05/manifest-v2-phase-out-begins.html?m=1) regarding the phasing out of MV2 extensions.
 
 ---
 
