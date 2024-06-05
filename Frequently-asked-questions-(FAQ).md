@@ -15,6 +15,7 @@ uBOL = uBlock Origin Lite.
 - [Is the limit on maximum number of DNR rules an issue?](#is-the-limit-on-maximum-number-of-dnr-rules-an-issue)
 - [What are the upsides of an MV3-based content blocker?](#what-are-the-upsides-of-an-mv3-based-content-blocker)
 - [Is uBO Lite a bad faith attempt at converting uBO to MV3?](#is-ubo-lite-a-bad-faith-attempt-at-converting-ubo-to-mv3)
+- [Can I use other content blocker(s) along uBO Lite?](#can-i-use-other-content-blockers-along-ubo-lite)
 
 ---
 
@@ -177,3 +178,13 @@ https://github.com/uBlockOrigin/uBOL-home/assets/585534/533ae329-9cf8-43f2-b5c0-
 </details>
 
 The choice of being entirely declarative for the sake of reliability and efficiency meant sacrificing being able to create custom filters, hence the "Lite" in uBO Lite: it's not meant as an MV3-compliant version of uBO, it's meant as a reliable Lite version of uBO, suitable for those who used uBO in an install-and-forget manner.
+
+---
+
+### Can I use other content blocker(s) along uBO Lite?
+
+No, for the same reasons that you should not use another content blocker with uBO. See <https://x.com/gorhill/status/1033706103782170625>.
+
+Also as with uBO, other non-content blocking extensions can also interfere. If you suffer filter issues with uBO Lite, first select a different blocking mode.
+
+If the issue still exists regardless of the blocking mode, try disabling all other extensions first to see if the issue persists (be sure to open the website with the issue in a new tab once you have disabled all other extensions).
