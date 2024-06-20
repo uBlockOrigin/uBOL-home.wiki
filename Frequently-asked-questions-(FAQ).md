@@ -10,7 +10,7 @@ uBOL = uBlock Origin Lite.
 - [If I install uBOL, will I see a difference with uBO?]()
 - [Is uBOL more efficient CPU- and memory-wise than uBO?](#is-ubol-more-efficient-cpu--and-memory-wise-than-ubo)
 - [Filtering capabilities which can't be ported to MV3](#filtering-capabilities-which-cant-be-ported-to-mv3)
-- [Filtering capabilities which can't enforced without broad read/modify permissions](#filtering-capabilities-which-cant-enforced-without-broad-readmodify-permissions)
+- [Filtering capabilities which can't enforced without broad read/modify permissions](#filtering-capabilities-which-cant-be-enforced-without-broad-readmodify-permissions)
 - [When do filter lists update?](#when-do-filter-lists-update)
 - [Is the limit on maximum number of DNR rules an issue?](#is-the-limit-on-maximum-number-of-dnr-rules-an-issue)
 - [What are the upsides of an MV3-based content blocker?](#what-are-the-upsides-of-an-mv3-based-content-blocker)
