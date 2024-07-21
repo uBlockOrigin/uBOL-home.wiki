@@ -144,7 +144,7 @@ No.
 
 My goal with uBO Lite is a **reliable** and **efficient** MV3-compliant content blocker, leveraging the filter lists used by uBO. I am satisfied that I fulfilled that goal by ensuring uBO Lite was entirely declarative -- though at the cost of limitations beyond those intrinsic to MV3.
 
-**Reliability**: Being entirely declarative, uBO Lite's service worker is not required to initiate DNR-, cosmetic-, or scriptlet-based filtering in a timely manner.
+**Reliability**: Being entirely declarative, uBO Lite's service worker is not required to initiate network-, cosmetic-, or scriptlet-based filtering in a timely manner.
 
 As a result, uBO Lite reliably filters at browser launch, or when navigating to new webpages while its service worker is suspended. This can't be achieved without uBO Lite's declarative approach. Example:
 
