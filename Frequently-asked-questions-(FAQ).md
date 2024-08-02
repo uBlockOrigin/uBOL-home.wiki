@@ -59,7 +59,7 @@ In truth, only benchmarks with proper methodology can really answer that questio
 
 At the moment, Firefox's implementation of declarativeNetRequest API is [JavaScript-based](https://searchfox.org/mozilla-central/source/toolkit/components/extensions/ExtensionDNR.sys.mjs) and does not appear to be particularly optimized (see [bugzilla 1853569](https://bugzilla.mozilla.org/show_bug.cgi?id=1853569)). Chromium's implementation is [C++-based](https://source.chromium.org/chromium/chromium/src/+/main:extensions/browser/api/declarative_net_request/).
 
-Keep in mind that uBO's own JavaScript-based filtering engine has been measured to be faster than a well-known Rust-based filtering engine.
+Keep in mind that uBO's own JavaScript-based network filtering engine has been measured to be faster than a well-known Rust-based filtering engine (though the measured difference back then was low single-digit µs, not something that will ever be perceivable by a end user).
 
 **Addendum:** A recent DebugBear benchmark started to shed a bit of light on performance comparison between MV2- and MV3-based content blockers, see <https://x.com/gorhill/status/1792648742752981086>.
 
