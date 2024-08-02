@@ -134,7 +134,7 @@ When also enabling all five _Annoyances_ rulesets, three _Miscellaneous_ ruleset
 
 ### What are the upsides of an MV3-based content blocker?
 
-For Chromium-based browsers specifically, MV3-based content blockers which are entirely declarative will properly filter at browser launch, which is not the case for MV2-based content blockers. Not all MV3-based blockers are entirely declarative.
+For Chromium-based browsers specifically, MV3-based content blockers which are entirely declarative will properly filter at browser launch, which is not the case for MV2-based content blockers. Not all MV3-based content blockers are entirely declarative, so these may still suffer filtering reliability issues at browser launch.
 
 Note though that this is not an issue for Firefox MV2-based content blockers, see [uBlock Origin works best on Firefox / Browser launch](https://github.com/gorhill/uBlock/wiki/uBlock-Origin-works-best-on-Firefox#browser-launch).
 
