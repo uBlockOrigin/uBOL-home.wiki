@@ -164,7 +164,7 @@ https://github.com/uBlockOrigin/uBOL-home/assets/585534/1ec7124e-37e8-4361-ab74-
 
 </details>
 
-**Efficiency**: uBO Lite being entirely declarative means it's service worker is lightweight and initialize optimally when activated.
+**Efficiency**: uBO Lite being entirely declarative means its service worker is lightweight and initialize optimally when activated.
 
 Non-declarative MV3-based content blockers will suffer unreliable filtering when their service worker has been suspended, since waking up a service worker requires a lot of initialization work and delays time-critical filtering abilities. Such content blocker may end up using trickery to force their service worker to always be up and running.
 
