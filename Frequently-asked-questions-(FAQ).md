@@ -47,6 +47,8 @@ Also, mind that by default there is no cosmetic filtering or scriptlet injection
 
 Furthermore, uBOL requires the default mode to be _Optimal_ or _Complete_ for some advanced filtering capabilities to take effect, while they are enabled by default in uBO (see [_Filtering capabilities which can't be enforced without broad read/modify permissions_](#filtering-capabilities-which-cant-be-enforced-without-broad-readmodify-permissions)).
 
+In general, uBOL will be less effective at dealing with [websites using anti-content blocker](https://x.com/gorhill/status/1792688494999155147) or minimizing website breakage because many filters can't be converted into DNR rules (see [log of conversion](https://github.com/uBlockOrigin/uBOL-home/blob/main/chromium/log.txt) for technical details).
+
 ~~Note that at time of writing, Firefox's DNR implementation does not yet support the `domainType` property ([bugzilla 1797408](https://bugzilla.mozilla.org/show_bug.cgi?id=1797408)), which may cause website breakage ([example](https://github.com/uBlockOrigin/uBOL-home/issues/90)).~~ Fixed in Firefox 128.
 
 ---
