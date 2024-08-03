@@ -57,7 +57,7 @@ In general, uBOL will be less effective at dealing with [websites using anti-con
 
 In truth, only benchmarks with proper methodology can really answer that question, otherwise it's all speculations. Given the difference between MV2 and MV3 extensions, a proper methodology would require to measure overall CPU and memory usage when loading actual webpages from real websites when both extensions are configured to act in a similar way.
 
-At the moment, Firefox's implementation of declarativeNetRequest API is [JavaScript-based](https://searchfox.org/mozilla-central/source/toolkit/components/extensions/ExtensionDNR.sys.mjs) and does not appear to be particularly optimized (see [bugzilla 1853569](https://bugzilla.mozilla.org/show_bug.cgi?id=1853569)). Chromium's implementation is [C++-based](https://source.chromium.org/chromium/chromium/src/+/main:extensions/browser/api/declarative_net_request/).
+At the moment, Firefox's implementation of declarativeNetRequest API is [JavaScript-based](https://searchfox.org/mozilla-central/source/toolkit/components/extensions/ExtensionDNR.sys.mjs) and does not appear to be particularly optimized (see [bugzilla 1745768](https://bugzilla.mozilla.org/show_bug.cgi?id=1745768)). Chromium's implementation is [C++-based](https://source.chromium.org/chromium/chromium/src/+/main:extensions/browser/api/declarative_net_request/).
 
 Keep in mind that uBO's own JavaScript-based network filtering engine has been measured to be faster than a well-known Rust-based filtering engine (though the measured difference back then was low single-digit µs, not something that will ever be perceivable by a end user).
 
