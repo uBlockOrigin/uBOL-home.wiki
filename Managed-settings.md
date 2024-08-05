@@ -1,5 +1,8 @@
-See:
-https://github.com/uBlockOrigin/uBOL-home/discussions/35
+[[Back to Wiki home|Home]]
+
+---
+
+See: https://github.com/uBlockOrigin/uBOL-home/discussions/35
 
 
 #### `disableFirstRunPage`
