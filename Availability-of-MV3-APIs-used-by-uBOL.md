@@ -1,3 +1,7 @@
+[[Back to Wiki home|Home]]
+
+---
+
 [As per MDN](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API). To be completed.
 
 APIs |  |  |  |
