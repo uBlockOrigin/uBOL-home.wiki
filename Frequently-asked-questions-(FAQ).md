@@ -1,4 +1,4 @@
-< [Home](../)
+[[Back to Wiki home|Home]]
 
 ## Frequently asked questions (FAQ)
 
