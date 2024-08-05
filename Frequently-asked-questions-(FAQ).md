@@ -1,3 +1,5 @@
+< [Home](..)
+
 ## Frequently asked questions (FAQ)
 
 uBO = uBlock Origin.
