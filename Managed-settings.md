@@ -29,7 +29,7 @@ Example of usage (Chromium on GNU/Linux):
 
 Disable uBOL for specific sites.
 
-Value: An array of strings
+Value: Array of strings.
 
 Example of usage (Chromium on GNU/Linux):
 
