@@ -183,7 +183,7 @@ https://github.com/uBlockOrigin/uBOL-home/assets/585534/533ae329-9cf8-43f2-b5c0-
 
 </details>
 
-The choice of being entirely declarative for the sake of reliability and efficiency meant sacrificing being able to create custom filters, hence the "Lite" in uBO Lite: it's not meant as an MV3-compliant version of uBO, it's meant as a reliable Lite version of uBO, suitable for those who used uBO in an install-and-forget manner.
+The choice of being entirely declarative for the sake of reliability and efficiency meant sacrificing being able to import filter lists or create custom filters, hence the "Lite" in uBO Lite: it's not meant as an MV3-compliant version of uBO, it's meant as a reliable Lite version of uBO, suitable for those who used uBO in an install-and-forget manner.
 
 ---
 
