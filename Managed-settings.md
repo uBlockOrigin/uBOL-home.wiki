@@ -44,3 +44,7 @@ Example of usage (Chromium on GNU/Linux):
       }
     }
 ```
+
+---
+
+People who know how to manage those settings under other OSes are welcome to contribute their knowledge here for the benefit of others.
