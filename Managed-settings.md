@@ -2,9 +2,6 @@
 
 ---
 
-See: https://github.com/uBlockOrigin/uBOL-home/discussions/35
-
-
 #### `disableFirstRunPage`
 
 Disable first-run page.
@@ -48,3 +45,5 @@ Example of usage (Chromium on GNU/Linux):
 ---
 
 People who know how to manage those settings under other OSes are welcome to contribute their knowledge here for the benefit of others, feel free to add useful information.
+
+See related issue <https://github.com/uBlockOrigin/uBOL-home/discussions/35>.
