@@ -18,6 +18,7 @@ uBOL = uBlock Origin Lite.
 - [What are the upsides of an MV3-based content blocker?](#what-are-the-upsides-of-an-mv3-based-content-blocker)
 - [Is uBO Lite a bad faith attempt at converting uBO to MV3?](#is-ubo-lite-a-bad-faith-attempt-at-converting-ubo-to-mv3)
 - [Can I use other content blocker(s) along uBO Lite?](#can-i-use-other-content-blockers-along-ubo-lite)
+- [Is the development of uBO Lite frozen?](#is-the-development-of-ubo-lite-frozen)
 
 ---
 
@@ -197,3 +198,15 @@ No, for the same reasons that you should not use another content blocker with uB
 Also as with uBO, other non-content blocking extensions can also interfere. If you suffer filter issues with uBO Lite, first select a different blocking mode.
 
 If the issue still exists regardless of the blocking mode, try disabling all other extensions first to see if the issue persists (be sure to open the website with the issue in a new tab once you have disabled all other extensions).
+
+---
+
+### Is the development of uBO Lite frozen?
+
+No.
+
+However I will be extremely careful to...
+- ... not add features which may end up undermining the current upsides of uBO Lite, like the benefits of its fully declarative approach
+- ... not add maintenance burden which could put the project at risk of dropped as happened with uMatrix
+
+---
