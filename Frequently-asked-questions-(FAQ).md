@@ -207,6 +207,6 @@ No.
 
 However I will be extremely careful to...
 - ... not add features which may end up undermining the current upsides of uBO Lite, like the benefits of its fully declarative approach
-- ... not add maintenance burden which could put the project at risk of dropped as happened with uMatrix
+- ... not add maintenance burden which could put the project at risk of being dropped (as happened with [uMatrix](https://github.com/gorhill/uMatrix))
 
 ---
