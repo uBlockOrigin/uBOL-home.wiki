@@ -54,6 +54,8 @@ Rulesets specified in the policy can't be enable/disable by the user.
 
 Refer to [ruleset-details.json](https://github.com/uBlockOrigin/uBOL-home/blob/main/chromium/rulesets/ruleset-details.json) to find out the id of a specific ruleset.
 
+Mind the [maximum number of enabled rulesets](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/MAX_NUMBER_OF_ENABLED_STATIC_RULESETS) imposed by the extension framework.
+
 Example of usage (Chromium on GNU/Linux), all rulesets except the default one(s) are disabled, _"AdGuard URL Tracking Protection"_ and _"EasyList/uBO – Cookie Notices"_ are enabled. `+default` is added so as to prevent the user from being able to disable it.
 
 ```json
