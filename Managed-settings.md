@@ -50,7 +50,7 @@ Value: Array of strings.
 
 Each string is the prefix `+` to enable or `-` to disable, followed by the id of the ruleset to enable/disable. The special value `-*` can be used to disable all non-default rulesets, except for those enabled by the policy.
 
-Rulesets specified in the policy can't be enable/disable by the user.
+Rulesets specified in the policy can't be enabled/disabled by the user.
 
 Refer to [ruleset-details.json](https://github.com/uBlockOrigin/uBOL-home/blob/main/chromium/rulesets/ruleset-details.json) to find out the id of a specific ruleset.
 
