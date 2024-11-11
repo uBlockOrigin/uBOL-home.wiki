@@ -42,6 +42,30 @@ Example of usage (Chromium on GNU/Linux):
     }
 ```
 
+#### `rulesets`
+
+Enable/disable specific rulesets.
+
+Value: Array of strings.
+
+Example of usage (Chromium on GNU/Linux), all rulesets except the default one(s) are disabled, _"AdGuard URL Tracking Protection"_ and _"EasyList/uBO – Cookie Notices"_ are enabled.
+
+```json
+    {
+      "3rdparty": {
+        "extensions": {
+          "ddkjiahejlhfcafbddmgiahcphecmpfh": {
+            "rulesets": [
+              "-*",
+              "+adguard-spyware-url",
+              "+annoyances-cookies"
+            ]
+          }
+        }
+      }
+    }
+```
+
 ---
 
 People who know how to manage those settings under other OSes are welcome to contribute their knowledge here for the benefit of others, feel free to add useful information.
