@@ -50,6 +50,8 @@ Value: Array of strings.
 
 Each string is the prefix `+` to enable or `-` to disable, followed by the id of the ruleset to enable/disable. The special value `-*` can be used to disable all non-default rulesets, except for those enabled by the policy.
 
+Rulesets specified in the policy can't be enable/disable by the user.
+
 Refer to [ruleset-details.json](https://github.com/uBlockOrigin/uBOL-home/blob/main/chromium/rulesets/ruleset-details.json) to find out the id of a specific ruleset.
 
 Example of usage (Chromium on GNU/Linux), all rulesets except the default one(s) are disabled, _"AdGuard URL Tracking Protection"_ and _"EasyList/uBO – Cookie Notices"_ are enabled.
@@ -61,6 +63,7 @@ Example of usage (Chromium on GNU/Linux), all rulesets except the default one(s)
           "ddkjiahejlhfcafbddmgiahcphecmpfh": {
             "rulesets": [
               "-*",
+              "+default",
               "+adguard-spyware-url",
               "+annoyances-cookies"
             ]
