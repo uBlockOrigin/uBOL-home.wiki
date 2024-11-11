@@ -28,6 +28,8 @@ Disable uBOL for specific sites.
 
 Value: Array of strings.
 
+Each string is a hostname to add to the list. You can remove specific hostname from the no-filtering list by prefixing with `-`, e.g. `-example.com`. To remove all entries from the no-filtering list, use `-*`.
+
 Example of usage (Chromium on GNU/Linux):
 
 ```json
