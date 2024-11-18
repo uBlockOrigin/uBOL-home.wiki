@@ -2,6 +2,12 @@
 
 ---
 
+At the moment, it is not possible to set through policies the filtering mode to _Optimal_ or _Complete_. The reason is that uBOL uses optional host permissions, which require a user gesture for a host permission to be granted, as required by the _Optimal_ or _Complete_ filtering mode.
+
+Related issue on Chromium issue tracker: <https://issues.chromium.org/issues/374073122>. Starring the issue may help its prioritization.
+
+---
+
 #### `disableFirstRunPage`
 
 Disable first-run page.
