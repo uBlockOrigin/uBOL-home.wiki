@@ -96,6 +96,20 @@ Each string is a token which dictates what must be disabled. Currently supported
 - `dashboard`: Prevent changes to any setting through the dashboard.
 - `filteringMode`: Prevent changes to either default or per-site filtering mode.
 
+Example of usage (Chromium on GNU/Linux):
+
+```json
+    {
+      "3rdparty": {
+        "extensions": {
+          "ddkjiahejlhfcafbddmgiahcphecmpfh": {
+            "disabledFeatures": [ "dashboard" ]
+          }
+        }
+      }
+    }
+```
+
 ---
 
 People who know how to manage those settings under other OSes are welcome to contribute their knowledge here for the benefit of others, feel free to add useful information.
