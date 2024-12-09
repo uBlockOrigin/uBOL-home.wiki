@@ -6,6 +6,8 @@ At the moment, it is not possible to set through policies the filtering mode to 
 
 Related issue on Chromium issue tracker: <https://issues.chromium.org/issues/374073122>. Starring the issue may help its prioritization.
 
+For more general information about configuring policy for extensions, see <https://www.chromium.org/administrators/configuring-policy-for-extensions/>.
+
 ---
 
 #### `disableFirstRunPage`
