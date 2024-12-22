@@ -193,9 +193,9 @@ The choice of being entirely declarative for the sake of reliability and efficie
 
 No, for the same reasons that you should not use another content blocker with uBO. See <https://x.com/gorhill/status/1033706103782170625>.
 
-Also as with uBO, other non-content blocking extensions can also interfere. If you suffer filter issues with uBO Lite, first select a different blocking mode.
+Also as with uBO, other non-content blocking extensions can also interfere. If you suffer filter issues with uBO Lite, first select a different filtering mode.
 
-If the issue still exists regardless of the blocking mode, try disabling all other extensions first to see if the issue persists (be sure to open the website with the issue in a new tab once you have disabled all other extensions).
+If the issue still exists regardless of the filtering mode, try disabling all other extensions first to see if the issue persists (be sure to open the website with the issue in a new tab once you have disabled all other extensions).
 
 ---
 
