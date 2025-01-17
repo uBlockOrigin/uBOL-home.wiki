@@ -8,6 +8,8 @@ Related issue on Chromium issue tracker: <https://issues.chromium.org/issues/374
 
 For more general information about configuring policy for extensions, see <https://www.chromium.org/administrators/configuring-policy-for-extensions/>.
 
+**Important:** It can take long seconds at browser launch before uBOL is able to read managed settings, and as a consequence there might be a delay at browser launch before they become effective and reflected in the user interface. This is out of control of uBOL. As soon as the [`storage.managed.get`](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/managed) API returns, the managed settings should then be properly enforced.
+
 ---
 
 #### `disableFirstRunPage`
