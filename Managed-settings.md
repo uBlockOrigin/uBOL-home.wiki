@@ -18,7 +18,7 @@ Disable first-run page.
 
 Value: Boolean.
 
-Example of usage (Chromium on GNU/Linux):
+Example of usage, Chromium on GNU/Linux:
 
 ```json
     {
@@ -30,6 +30,13 @@ Example of usage (Chromium on GNU/Linux):
         }
       }
     }
+```
+
+Google Chrome on Windows:
+
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
+"disableFirstRunPage"=dword:00000001
 ```
 
 #### `noFiltering`
