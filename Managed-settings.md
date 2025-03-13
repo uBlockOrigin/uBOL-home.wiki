@@ -18,7 +18,7 @@ Disable first-run page.
 
 Value: Boolean.
 
-Example of usage, Chromium on GNU/Linux:
+##### disableFirstRunPage for Chromium on GNU/Linux:
 
 ```json
     {
@@ -32,7 +32,7 @@ Example of usage, Chromium on GNU/Linux:
     }
 ```
 
-Google Chrome on Windows:
+##### disableFirstRunPage for Google Chrome on Windows:
 
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
@@ -47,7 +47,7 @@ Value: Array of strings.
 
 Each string is a hostname to add to the list. You can remove specific hostname from the no-filtering list by prefixing with `-`, e.g. `-example.com`. To remove all entries from the no-filtering list, use `-*`.
 
-Example of usage (Chromium on GNU/Linux):
+##### noFiltering (Chromium on GNU/Linux):
 
 ```json
     {
@@ -59,6 +59,15 @@ Example of usage (Chromium on GNU/Linux):
         }
       }
     }
+```
+
+##### noFiltering for Google Chrome on Windows:
+
+Exactly use ` ,` (comma + space) to separate values
+
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
+"noFiltering"=reg_sz:["example.com", "mycorp.test"]
 ```
 
 #### `rulesets`
@@ -75,7 +84,9 @@ Refer to [ruleset-details.json](https://github.com/uBlockOrigin/uBOL-home/blob/m
 
 Mind the [maximum number of enabled rulesets](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/MAX_NUMBER_OF_ENABLED_STATIC_RULESETS) imposed by the extension framework.
 
-Example of usage (Chromium on GNU/Linux), all rulesets except the default one(s) are disabled, _"AdGuard URL Tracking Protection"_ and _"EasyList/uBO – Cookie Notices"_ are enabled. `+default` is added so as to prevent the user from being able to disable it.
+Example of usage, all rulesets except the default one(s) are disabled, _"AdGuard URL Tracking Protection"_ and _"EasyList/uBO – Cookie Notices"_ are enabled. `+default` is added so as to prevent the user from being able to disable it.
+
+##### rulesets for Chromium on GNU/Linux
 
 ```json
     {
@@ -94,6 +105,15 @@ Example of usage (Chromium on GNU/Linux), all rulesets except the default one(s)
     }
 ```
 
+##### rulesets for Google Chrome on Windows
+
+Exactly use ` ,` (comma + space) to separate values
+
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
+"rulesets"=reg_sz:["-*", "+default", "+adguard-spyware-url", "+annoyances-cookies"]
+```
+
 ---
 
 #### `disabledFeatures`
@@ -107,7 +127,7 @@ Each string is a token which dictates what must be disabled. Currently supported
 - `dashboard`: Prevent changes to any setting through the dashboard.
 - `filteringMode`: Prevent changes to either default or per-site filtering mode.
 
-Example of usage (Chromium on GNU/Linux):
+##### disabledFeatures for Chromium on GNU/Linux
 
 ```json
     {
@@ -119,6 +139,15 @@ Example of usage (Chromium on GNU/Linux):
         }
       }
     }
+```
+
+##### disabledFeatures for Google Chrome on Windows
+
+Exactly use ` , (comma + space) to separate values
+
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
+"disabledFeatures"=reg_sz:["dashboard"]
 ```
 
 ---
