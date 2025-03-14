@@ -39,6 +39,18 @@ Value: Boolean.
 "disableFirstRunPage"=dword:00000001
 ```
 
+##### OS-agnostic Chrome disableFirstRunPage policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
+
+This JSON snippet should be added in the free-form input named *Policy for extensions*.
+
+```json
+{
+  "disableFirstRunPage" : {
+    "Value" : true
+  }
+}
+```
+
 #### `noFiltering`
 
 Disable uBOL for specific sites.
@@ -68,6 +80,19 @@ Exactly use ` ,` (comma + space) to separate values
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
 "noFiltering"=reg_sz:["example.com", "mycorp.test"]
+```
+
+##### OS-agnostic Chrome noFiltering policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
+
+```json
+{
+  "noFiltering" : {
+    "Value" : [
+      "example.com",
+      "mycorp.test"
+    ]
+  }
+}
 ```
 
 #### `rulesets`
@@ -114,6 +139,21 @@ Exactly use ` ,` (comma + space) to separate values
 "rulesets"=reg_sz:["-*", "+default", "+adguard-spyware-url", "+annoyances-cookies"]
 ```
 
+##### OS-agnostic Chrome rulesets policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
+
+```json
+{
+  "rulesets" : {
+    "Value" : [
+      "-*",
+      "+default",
+      "+adguard-spyware-url",
+      "+annoyances-cookies"
+    ]
+  }
+}
+```
+
 ---
 
 #### `disabledFeatures`
@@ -148,6 +188,18 @@ Exactly use ` , (comma + space) to separate values
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
 "disabledFeatures"=reg_sz:["dashboard"]
+```
+
+##### OS-agnostic Chrome disabledFeatures policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
+
+```json
+{
+  "disabledFeatures" : {
+    "Value" : [
+      "dashboard"
+    ]
+  }
+}
 ```
 
 ---
