@@ -12,13 +12,13 @@ For more general information about configuring policy for extensions, see <https
 
 ---
 
-#### `disableFirstRunPage`
+### `disableFirstRunPage`
 
 Disable first-run page.
 
 Value: Boolean.
 
-##### disableFirstRunPage for Chromium on GNU/Linux:
+#### disableFirstRunPage for Chromium on GNU/Linux:
 
 ```json
     {
@@ -32,26 +32,28 @@ Value: Boolean.
     }
 ```
 
-##### disableFirstRunPage for Google Chrome on Windows:
+#### disableFirstRunPage for Google Chrome on Windows:
 
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
 "disableFirstRunPage"=dword:00000001
 ```
 
-##### OS-agnostic Chrome disableFirstRunPage policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
+#### OS-agnostic Chrome disableFirstRunPage policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
 
 This JSON snippet should be added in the free-form input named *Policy for extensions*.
 
 ```json
 {
   "disableFirstRunPage" : {
-    "Value" : true
+    "Value": true
   }
 }
 ```
 
-#### `noFiltering`
+---
+
+### `noFiltering`
 
 Disable uBOL for specific sites.
 
@@ -59,7 +61,7 @@ Value: Array of strings.
 
 Each string is a hostname to add to the list. You can remove specific hostname from the no-filtering list by prefixing with `-`, e.g. `-example.com`. To remove all entries from the no-filtering list, use `-*`.
 
-##### noFiltering (Chromium on GNU/Linux):
+#### noFiltering (Chromium on GNU/Linux):
 
 ```json
     {
@@ -73,21 +75,21 @@ Each string is a hostname to add to the list. You can remove specific hostname f
     }
 ```
 
-##### noFiltering for Google Chrome on Windows:
+#### noFiltering for Google Chrome on Windows:
 
-Exactly use ` ,` (comma + space) to separate values
+Exactly use `, ` (comma + space) to separate values.
 
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
 "noFiltering"=reg_sz:["example.com", "mycorp.test"]
 ```
 
-##### OS-agnostic Chrome noFiltering policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
+#### OS-agnostic Chrome noFiltering policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
 
 ```json
 {
   "noFiltering" : {
-    "Value" : [
+    "Value": [
       "example.com",
       "mycorp.test"
     ]
@@ -95,7 +97,9 @@ Exactly use ` ,` (comma + space) to separate values
 }
 ```
 
-#### `rulesets`
+---
+
+### `rulesets`
 
 Enable/disable specific rulesets.
 
@@ -111,7 +115,7 @@ Mind the [maximum number of enabled rulesets](https://developer.mozilla.org/en-U
 
 Example of usage, all rulesets except the default one(s) are disabled, _"AdGuard URL Tracking Protection"_ and _"EasyList/uBO – Cookie Notices"_ are enabled. `+default` is added so as to prevent the user from being able to disable it.
 
-##### rulesets for Chromium on GNU/Linux
+#### rulesets for Chromium on GNU/Linux
 
 ```json
     {
@@ -130,21 +134,21 @@ Example of usage, all rulesets except the default one(s) are disabled, _"AdGuard
     }
 ```
 
-##### rulesets for Google Chrome on Windows
+#### rulesets for Google Chrome on Windows
 
-Exactly use ` ,` (comma + space) to separate values
+Exactly use `, ` (comma + space) to separate values.
 
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
 "rulesets"=reg_sz:["-*", "+default", "+adguard-spyware-url", "+annoyances-cookies"]
 ```
 
-##### OS-agnostic Chrome rulesets policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
+#### OS-agnostic Chrome rulesets policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
 
 ```json
 {
-  "rulesets" : {
-    "Value" : [
+  "rulesets": {
+    "Value": [
       "-*",
       "+default",
       "+adguard-spyware-url",
@@ -156,7 +160,7 @@ Exactly use ` ,` (comma + space) to separate values
 
 ---
 
-#### `disabledFeatures`
+### `disabledFeatures`
 
 Disable specific user-facing features.
 
@@ -167,7 +171,7 @@ Each string is a token which dictates what must be disabled. Currently supported
 - `dashboard`: Prevent changes to any setting through the dashboard.
 - `filteringMode`: Prevent changes to either default or per-site filtering mode.
 
-##### disabledFeatures for Chromium on GNU/Linux
+#### disabledFeatures for Chromium on GNU/Linux
 
 ```json
     {
@@ -181,21 +185,21 @@ Each string is a token which dictates what must be disabled. Currently supported
     }
 ```
 
-##### disabledFeatures for Google Chrome on Windows
+#### disabledFeatures for Google Chrome on Windows
 
-Exactly use ` , (comma + space) to separate values
+Exactly use `, ` (comma + space) to separate values.
 
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
 "disabledFeatures"=reg_sz:["dashboard"]
 ```
 
-##### OS-agnostic Chrome disabledFeatures policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
+#### OS-agnostic Chrome disabledFeatures policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
 
 ```json
 {
-  "disabledFeatures" : {
-    "Value" : [
+  "disabledFeatures": {
+    "Value": [
       "dashboard"
     ]
   }
