@@ -22,7 +22,7 @@ uBOL = uBlock Origin Lite.
 
 ---
 
-### Will uBO automatically transition to uBO Lite in the Chrome Web Store?
+### Will [uBO](https://chromewebstore.google.com/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm) automatically transition to [uBO Lite](https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh) in the Chrome Web Store?
 
 No.
 
