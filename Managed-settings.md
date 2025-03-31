@@ -211,7 +211,7 @@ Exactly use `, ` (comma + space) to separate values.
 Documentation from other people:
 
 - ["Configuration steps"](https://github.com/uBlockOrigin/uBOL-home/discussions/316#discussioncomment-12654312) by 
-@mauromortier
+[@mauromortier](https://github.com/mauromortier)
 
 People who know how to manage those settings under other OSes are welcome to contribute their knowledge here for the benefit of others, feel free to add useful information.
 
