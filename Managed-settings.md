@@ -2,7 +2,7 @@
 
 ---
 
-With uBO Lite version 2025.4.13.1188 and above, the default filtering mode is Optimal. More settings will be added to control the default filtering mode and to allow more filtering mode for specific sites. ~~At the moment, it is not possible to set through policies the filtering mode to _Optimal_ or _Complete_. The reason is that uBOL uses optional host permissions, which require a user gesture for a host permission to be granted, as required by the _Optimal_ or _Complete_ filtering mode.~~
+With uBO Lite version 2025.4.13.1188 and above, the default filtering mode is Optimal. More settings will be added to control the default filtering mode and to allow more filtering mode for specific websites. ~~At the moment, it is not possible to set through policies the filtering mode to _Optimal_ or _Complete_. The reason is that uBOL uses optional host permissions, which require a user gesture for a host permission to be granted, as required by the _Optimal_ or _Complete_ filtering mode.~~
 
 ~~Related issue on Chromium issue tracker: <https://issues.chromium.org/issues/374073122>. Starring the issue may help its prioritization.~~
 
