@@ -26,7 +26,7 @@ By default, the filtering mode is _optimal_, and `defaultFiltering` allows to pi
 
 Value: a string, one of `"none"`, `"basic"`, `"optimal"`, `"complete"`.
 
-#### defaultFiltering (Chromium on GNU/Linux):
+<details><summary>Chromium on GNU/Linux:</summary>
 
 ```json
 {
@@ -39,6 +39,7 @@ Value: a string, one of `"none"`, `"basic"`, `"optimal"`, `"complete"`.
   }
 }
 ```
+</details>
 
 ---
 
@@ -53,7 +54,7 @@ Each string is a token which dictates what must be disabled. Currently supported
 - `dashboard`: Prevent changes to any setting through the dashboard.
 - `filteringMode`: Prevent changes to either default or per-site filtering mode.
 
-#### disabledFeatures for Chromium on GNU/Linux
+<details><summary>Chromium on GNU/Linux:</summary>
 
 ```json
 {
@@ -66,8 +67,9 @@ Each string is a token which dictates what must be disabled. Currently supported
   }
 }
 ```
+</details>
 
-#### disabledFeatures for Google Chrome on Windows
+<details><summary>Google Chrome on Windows:</summary>
 
 Exactly use `, ` (comma + space) to separate values.
 
@@ -75,8 +77,11 @@ Exactly use `, ` (comma + space) to separate values.
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
 "disabledFeatures"=reg_sz:["dashboard"]
 ```
+</details>
 
-#### OS-agnostic Chrome disabledFeatures policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
+<details><summary>OS-agnostic Chrome policy:</summary>
+
+OS-agnostic Chrome policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
 
 ```json
 {
@@ -87,6 +92,7 @@ Exactly use `, ` (comma + space) to separate values.
   }
 }
 ```
+</details>
 
 ---
 
@@ -96,7 +102,7 @@ Disable first-run page.
 
 Value: Boolean.
 
-#### disableFirstRunPage for Chromium on GNU/Linux:
+<details><summary>Chromium on GNU/Linux:</summary>
 
 ```json
 {
@@ -109,15 +115,19 @@ Value: Boolean.
   }
 }
 ```
+</details>
 
-#### disableFirstRunPage for Google Chrome on Windows:
+<details><summary>Google Chrome on Windows:</summary>
 
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
 "disableFirstRunPage"=dword:00000001
 ```
+</details>
 
-#### OS-agnostic Chrome disableFirstRunPage policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
+<details><summary>OS-agnostic Chrome policy:</summary>
+
+OS-agnostic Chrome policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
 
 This JSON snippet should be added in the free-form input named *Policy for extensions*.
 
@@ -128,6 +138,7 @@ This JSON snippet should be added in the free-form input named *Policy for exten
   }
 }
 ```
+</details>
 
 ---
 
@@ -139,7 +150,7 @@ Value: Array of strings.
 
 Each string is a hostname to add to the list. You can remove specific hostname from the no-filtering list by prefixing with `-`, e.g. `-example.com`. To remove all entries from the no-filtering list, use `-*`.
 
-#### noFiltering (Chromium on GNU/Linux):
+<details><summary>Chromium on GNU/Linux:</summary>
 
 ```json
 {
@@ -152,8 +163,9 @@ Each string is a hostname to add to the list. You can remove specific hostname f
   }
 }
 ```
+</details>
 
-#### noFiltering for Google Chrome on Windows:
+<details><summary>Google Chrome on Windows:</summary>
 
 Exactly use `, ` (comma + space) to separate values.
 
@@ -161,8 +173,11 @@ Exactly use `, ` (comma + space) to separate values.
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
 "noFiltering"=reg_sz:["example.com", "mycorp.test"]
 ```
+</details>
 
-#### OS-agnostic Chrome noFiltering policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
+<details><summary>OS-agnostic Chrome policy:</summary>
+
+OS-agnostic Chrome policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
 
 ```json
 {
@@ -174,6 +189,7 @@ Exactly use `, ` (comma + space) to separate values.
   }
 }
 ```
+</details>
 
 ---
 
@@ -193,7 +209,7 @@ Mind the [maximum number of enabled rulesets](https://developer.mozilla.org/en-U
 
 Example of usage, all rulesets except the default one(s) are disabled, _"AdGuard URL Tracking Protection"_ and _"EasyList/uBO – Cookie Notices"_ are enabled. `+default` is added so as to prevent the user from being able to disable it.
 
-#### rulesets for Chromium on GNU/Linux
+<details><summary>Chromium on GNU/Linux:</summary>
 
 ```json
 {
@@ -211,8 +227,9 @@ Example of usage, all rulesets except the default one(s) are disabled, _"AdGuard
   }
 }
 ```
+</details>
 
-#### rulesets for Google Chrome on Windows
+<details><summary>Google Chrome on Windows:</summary>
 
 Exactly use `, ` (comma + space) to separate values.
 
@@ -220,8 +237,11 @@ Exactly use `, ` (comma + space) to separate values.
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
 "rulesets"=reg_sz:["-*", "+default", "+adguard-spyware-url", "+annoyances-cookies"]
 ```
+</details>
 
-#### OS-agnostic Chrome rulesets policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
+<details><summary>OS-agnostic Chrome policy:</summary>
+
+OS-agnostic Chrome policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
 
 ```json
 {
@@ -235,6 +255,7 @@ Exactly use `, ` (comma + space) to separate values.
   }
 }
 ```
+</details>
 
 ---
 
