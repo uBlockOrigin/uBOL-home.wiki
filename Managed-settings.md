@@ -10,6 +10,84 @@ For more general information about configuring policy for extensions, see <https
 
 **Important:** It can take long seconds at browser launch before uBOL is able to read managed settings, and as a consequence there might be a delay at browser launch before they become effective and reflected in the user interface. This is out of control of uBOL. As soon as the [`storage.managed.get`](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/managed) API returns, the managed settings should then be properly enforced.
 
+Available managed settings:
+
+- [`defaultFiltering`](#disablefirstrunpage)
+- [`disabledFeatures`](#disabledfeatures)
+- [`disableFirstRunPage`](#disablefirstrunpage)
+- [`noFiltering`](#nofiltering)
+- [`rulesets`](#rulesets)
+
+---
+
+### `defaultFiltering`
+
+By default, the filtering mode is _optimal_, and `defaultFiltering` allows to pick a different default filtering mode.
+
+Value: a string, one of `"none"`, `"basic"`, `"optimal"`, `"complete"`.
+
+#### defaultFiltering (Chromium on GNU/Linux):
+
+```json
+{
+  "3rdparty": {
+    "extensions": {
+      "ddkjiahejlhfcafbddmgiahcphecmpfh": {
+        "defaultFiltering": "basic"
+      }
+    }
+  }
+}
+```
+
+---
+
+### `disabledFeatures`
+
+Disable specific user-facing features.
+
+Value: Array of strings.
+
+Each string is a token which dictates what must be disabled. Currently supported tokens:
+
+- `dashboard`: Prevent changes to any setting through the dashboard.
+- `filteringMode`: Prevent changes to either default or per-site filtering mode.
+
+#### disabledFeatures for Chromium on GNU/Linux
+
+```json
+{
+  "3rdparty": {
+    "extensions": {
+      "ddkjiahejlhfcafbddmgiahcphecmpfh": {
+        "disabledFeatures": [ "dashboard" ]
+      }
+    }
+  }
+}
+```
+
+#### disabledFeatures for Google Chrome on Windows
+
+Exactly use `, ` (comma + space) to separate values.
+
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
+"disabledFeatures"=reg_sz:["dashboard"]
+```
+
+#### OS-agnostic Chrome disabledFeatures policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
+
+```json
+{
+  "disabledFeatures": {
+    "Value": [
+      "dashboard"
+    ]
+  }
+}
+```
+
 ---
 
 ### `disableFirstRunPage`
@@ -47,28 +125,6 @@ This JSON snippet should be added in the free-form input named *Policy for exten
 {
   "disableFirstRunPage" : {
     "Value": true
-  }
-}
-```
-
----
-
-### `defaultFiltering`
-
-By default, the filtering mode is _optimal_, and `defaultFiltering` allows to pick a different default filtering mode.
-
-Value: a string, one of `"none"`, `"basic"`, `"optimal"`, `"complete"`.
-
-#### defaultFiltering (Chromium on GNU/Linux):
-
-```json
-{
-  "3rdparty": {
-    "extensions": {
-      "ddkjiahejlhfcafbddmgiahcphecmpfh": {
-        "defaultFiltering": "basic"
-      }
-    }
   }
 }
 ```
@@ -175,54 +231,6 @@ Exactly use `, ` (comma + space) to separate values.
       "+default",
       "+adguard-spyware-url",
       "+annoyances-cookies"
-    ]
-  }
-}
-```
-
----
-
-### `disabledFeatures`
-
-Disable specific user-facing features.
-
-Value: Array of strings.
-
-Each string is a token which dictates what must be disabled. Currently supported tokens:
-
-- `dashboard`: Prevent changes to any setting through the dashboard.
-- `filteringMode`: Prevent changes to either default or per-site filtering mode.
-
-#### disabledFeatures for Chromium on GNU/Linux
-
-```json
-{
-  "3rdparty": {
-    "extensions": {
-      "ddkjiahejlhfcafbddmgiahcphecmpfh": {
-        "disabledFeatures": [ "dashboard" ]
-      }
-    }
-  }
-}
-```
-
-#### disabledFeatures for Google Chrome on Windows
-
-Exactly use `, ` (comma + space) to separate values.
-
-```
-[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
-"disabledFeatures"=reg_sz:["dashboard"]
-```
-
-#### OS-agnostic Chrome disabledFeatures policy on https://admin.google.com/ac/chrome/apps/user?ref=browser
-
-```json
-{
-  "disabledFeatures": {
-    "Value": [
-      "dashboard"
     ]
   }
 }
