@@ -53,6 +53,28 @@ This JSON snippet should be added in the free-form input named *Policy for exten
 
 ---
 
+### `defaultFiltering`
+
+By default, the filtering mode is _optimal_, and `defaultFiltering` allows to pick a different default filtering mode.
+
+Value: a string, one of `"none"`, `"basic"`, `"optimal"`, `"complete"`.
+
+#### defaultFiltering (Chromium on GNU/Linux):
+
+```json
+{
+  "3rdparty": {
+    "extensions": {
+      "ddkjiahejlhfcafbddmgiahcphecmpfh": {
+        "defaultFiltering": "basic"
+      }
+    }
+  }
+}
+```
+
+---
+
 ### `noFiltering`
 
 Disable uBOL for specific sites.
@@ -64,15 +86,15 @@ Each string is a hostname to add to the list. You can remove specific hostname f
 #### noFiltering (Chromium on GNU/Linux):
 
 ```json
-    {
-      "3rdparty": {
-        "extensions": {
-          "ddkjiahejlhfcafbddmgiahcphecmpfh": {
-            "noFiltering": [ "example.com", "mycorp.test" ]
-          }
-        }
+{
+  "3rdparty": {
+    "extensions": {
+      "ddkjiahejlhfcafbddmgiahcphecmpfh": {
+        "noFiltering": [ "example.com", "mycorp.test" ]
       }
     }
+  }
+}
 ```
 
 #### noFiltering for Google Chrome on Windows:
@@ -118,20 +140,20 @@ Example of usage, all rulesets except the default one(s) are disabled, _"AdGuard
 #### rulesets for Chromium on GNU/Linux
 
 ```json
-    {
-      "3rdparty": {
-        "extensions": {
-          "ddkjiahejlhfcafbddmgiahcphecmpfh": {
-            "rulesets": [
-              "-*",
-              "+default",
-              "+adguard-spyware-url",
-              "+annoyances-cookies"
-            ]
-          }
-        }
+{
+  "3rdparty": {
+    "extensions": {
+      "ddkjiahejlhfcafbddmgiahcphecmpfh": {
+        "rulesets": [
+          "-*",
+          "+default",
+          "+adguard-spyware-url",
+          "+annoyances-cookies"
+        ]
       }
     }
+  }
+}
 ```
 
 #### rulesets for Google Chrome on Windows
@@ -174,15 +196,15 @@ Each string is a token which dictates what must be disabled. Currently supported
 #### disabledFeatures for Chromium on GNU/Linux
 
 ```json
-    {
-      "3rdparty": {
-        "extensions": {
-          "ddkjiahejlhfcafbddmgiahcphecmpfh": {
-            "disabledFeatures": [ "dashboard" ]
-          }
-        }
+{
+  "3rdparty": {
+    "extensions": {
+      "ddkjiahejlhfcafbddmgiahcphecmpfh": {
+        "disabledFeatures": [ "dashboard" ]
       }
     }
+  }
+}
 ```
 
 #### disabledFeatures for Google Chrome on Windows
