@@ -21,15 +21,15 @@ Value: Boolean.
 #### disableFirstRunPage for Chromium on GNU/Linux:
 
 ```json
-    {
-      "3rdparty": {
-        "extensions": {
-          "ddkjiahejlhfcafbddmgiahcphecmpfh": {
-            "disableFirstRunPage": true
-          }
-        }
+{
+  "3rdparty": {
+    "extensions": {
+      "ddkjiahejlhfcafbddmgiahcphecmpfh": {
+        "disableFirstRunPage": true
       }
     }
+  }
+}
 ```
 
 #### disableFirstRunPage for Google Chrome on Windows:
