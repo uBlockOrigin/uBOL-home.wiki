@@ -12,28 +12,6 @@ For more general information about configuring policy for extensions, see <https
 
 ---
 
-## Automated uBOL deployment
-
-To automatically deploy uBOL to managed devices and silently consent to the MV3-related host permissions, follow the below steps.
-
-### Windows Registry:
-
-`HKLM\SOFTWARE\Policies\Google\Chrome\ExtensionInstallList\X`
-
-Replace `X` with your lowest sequence number starting from 1.
-
-REG_SZ -> `ddkjiahejlhfcafbddmgiahcphecmpfh`
-
-`HKLM\SOFTWARE\Policies\Google\Chrome\ExtensionSettings\ddkjiahejlhfcafbddmgiahcphecmpfh`
-
-REG_SZ -> `{"installation_mode":"force_installed","runtime_allowed_hosts":"*://*"}`
-
-For more information, see the [Chrome documentation](https://chromeenterprise.google/policies/#ExtensionSettings).
-
-Swap `\Google\Chrome\` for `\Microsoft\Edge\` to get the equivalent paths for Microsoft's Edge browser.
-
----
-
 ## uBOL managed settings:
 
 - [`defaultFiltering`](#disablefirstrunpage)
