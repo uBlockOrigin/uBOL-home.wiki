@@ -267,7 +267,7 @@ OS-agnostic Chrome policy on https://admin.google.com/ac/chrome/apps/user?ref=br
 
 Enable/disable the counter on the toolbar icon.
 
-Value: Boolean.
+Value: Boolean, enabled by default.
 
 ---
 
@@ -275,7 +275,7 @@ Value: Boolean.
 
 Enable/disable strict blocking.
 
-Value: Boolean.
+Value: Boolean. enabled by default.
 
 ---
 
