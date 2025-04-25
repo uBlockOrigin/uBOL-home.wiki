@@ -19,6 +19,8 @@ For more general information about configuring policy for extensions, see <https
 - [`disableFirstRunPage`](#disablefirstrunpage)
 - [`noFiltering`](#nofiltering)
 - [`rulesets`](#rulesets)
+- [`showBlockedCount`](#showblockedcount)
+- [`strictBlockMode`](#strictblockmode)
 
 ---
 
@@ -258,6 +260,22 @@ OS-agnostic Chrome policy on https://admin.google.com/ac/chrome/apps/user?ref=br
 }
 ```
 </details>
+
+---
+
+### `showBlockedCount`
+
+Enable/disable the counter on the toolbar icon.
+
+Value: Boolean.
+
+---
+
+### `strictBlockMode`
+
+Enable/disable strict blocking.
+
+Value: Boolean.
 
 ---
 
