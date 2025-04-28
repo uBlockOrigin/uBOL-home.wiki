@@ -98,7 +98,7 @@ Exactly use `, ` (comma + space) to separate values.
 
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
-"disabledFeatures"="[\"dashboard\"]"
+"disabledFeatures"="["dashboard"]"
 ```
 </details>
 
@@ -109,7 +109,7 @@ Exactly use `, ` (comma + space) to separate values.
 
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge\3rdparty\extensions\cimighlppcgcoapaliogpjjdehbnofhn\policy]
-"disabledFeatures"="[\"dashboard\"]"
+"disabledFeatures"="["dashboard"]"
 ```
 </details>
 
@@ -216,7 +216,7 @@ Exactly use `, ` (comma + space) to separate values.
 
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
-"noFiltering"="[\"example.com\", \"mycorp.test\"]"
+"noFiltering"="["example.com", "mycorp.test"]"
 ```
 </details>
 
@@ -229,7 +229,7 @@ Exactly use `, ` (comma + space) to separate values.
 
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge\3rdparty\extensions\cimighlppcgcoapaliogpjjdehbnofhn\policy]
-"noFiltering"="[\"example.com\", \"mycorp.test\"]"
+"noFiltering"="["example.com", "mycorp.test"]"
 ```
 </details>
 
@@ -294,7 +294,7 @@ Exactly use `, ` (comma + space) to separate values.
 
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
-"rulesets"="[\"-*\", \"+default\", \"+adguard-spyware-url\", \"+annoyances-cookies\"]"
+"rulesets"="["-*", "+default", "+adguard-spyware-url", "+annoyances-cookies"]"
 ```
 </details>
 
@@ -305,7 +305,7 @@ Exactly use `, ` (comma + space) to separate values.
 
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge\3rdparty\extensions\cimighlppcgcoapaliogpjjdehbnofhn\policy]
-"rulesets"="[\"-*\", \"+default\", \"+adguard-spyware-url\", \"+annoyances-cookies\"]"
+"rulesets"="["-*", "+default", "+adguard-spyware-url", "+annoyances-cookies"]"
 ```
 </details>
 
