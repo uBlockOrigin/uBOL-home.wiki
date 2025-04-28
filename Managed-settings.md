@@ -45,6 +45,24 @@ Value: a string, one of `"none"`, `"basic"`, `"optimal"`, `"complete"`.
 ```
 </details>
 
+<details><summary>Google Chrome on Windows:</summary>
+Data Type: REG_SZ
+
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
+"defaultFiltering"="optimal"
+```
+</details>
+
+<details><summary>Microsoft Edge on Windows:</summary>
+Data Type: REG_SZ
+
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge\3rdparty\extensions\cimighlppcgcoapaliogpjjdehbnofhn\policy]
+"defaultFiltering"="optimal"
+```
+</details>
+
 ---
 
 ### `disabledFeatures`
@@ -74,12 +92,24 @@ Each string is a token which dictates what must be disabled. Currently supported
 </details>
 
 <details><summary>Google Chrome on Windows:</summary>
+Data Type: REG_SZ
 
 Exactly use `, ` (comma + space) to separate values.
 
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
-"disabledFeatures"=reg_sz:["dashboard"]
+"disabledFeatures"="[\"dashboard\"]"
+```
+</details>
+
+<details><summary>Microsoft Edge on Windows:</summary>
+Data Type: REG_SZ
+
+Exactly use `, ` (comma + space) to separate values.
+
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge\3rdparty\extensions\cimighlppcgcoapaliogpjjdehbnofhn\policy]
+"disabledFeatures"="[\"dashboard\"]"
 ```
 </details>
 
@@ -122,9 +152,19 @@ Value: Boolean.
 </details>
 
 <details><summary>Google Chrome on Windows:</summary>
+Data Type: REG_DWORD
 
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
+"disableFirstRunPage"=dword:00000001
+```
+</details>
+
+<details><summary>Microsoft Edge on Windows:</summary>
+Data Type: REG_DWORD
+
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge\3rdparty\extensions\cimighlppcgcoapaliogpjjdehbnofhn\policy]
 "disableFirstRunPage"=dword:00000001
 ```
 </details>
@@ -170,12 +210,26 @@ Each string is a hostname to add to the list. You can remove specific hostname f
 </details>
 
 <details><summary>Google Chrome on Windows:</summary>
+Data Type: REG_SZ
 
 Exactly use `, ` (comma + space) to separate values.
 
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
-"noFiltering"=reg_sz:["example.com", "mycorp.test"]
+"noFiltering"="[\"example.com\", \"mycorp.test\"]"
+```
+</details>
+
+</details>
+
+<details><summary>Microsoft Edge on Windows:</summary>
+Data Type: REG_SZ
+
+Exactly use `, ` (comma + space) to separate values.
+
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge\3rdparty\extensions\cimighlppcgcoapaliogpjjdehbnofhn\policy]
+"noFiltering"="[\"example.com\", \"mycorp.test\"]"
 ```
 </details>
 
@@ -234,12 +288,24 @@ Example of usage, all rulesets except the default one(s) are disabled, _"AdGuard
 </details>
 
 <details><summary>Google Chrome on Windows:</summary>
+Data Type: REG_SZ
 
 Exactly use `, ` (comma + space) to separate values.
 
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
-"rulesets"=reg_sz:["-*", "+default", "+adguard-spyware-url", "+annoyances-cookies"]
+"rulesets"="[\"-*\", \"+default\", \"+adguard-spyware-url\", \"+annoyances-cookies\"]"
+```
+</details>
+
+<details><summary>Microsoft Edge on Windows:</summary>
+Data Type: REG_SZ
+
+Exactly use `, ` (comma + space) to separate values.
+
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge\3rdparty\extensions\cimighlppcgcoapaliogpjjdehbnofhn\policy]
+"rulesets"="[\"-*\", \"+default\", \"+adguard-spyware-url\", \"+annoyances-cookies\"]"
 ```
 </details>
 
@@ -269,6 +335,24 @@ Enable/disable the counter on the toolbar icon.
 
 Value: Boolean, enabled by default.
 
+<details><summary>Google Chrome on Windows:</summary>
+Data Type: REG_DWORD
+
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
+"showBlockedCount"=dword:00000001
+```
+</details>
+
+<details><summary>Microsoft Edge on Windows:</summary>
+Data Type: REG_DWORD
+
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge\3rdparty\extensions\cimighlppcgcoapaliogpjjdehbnofhn\policy]
+"showBlockedCount"=dword:00000001
+```
+</details>
+
 ---
 
 ### `strictBlockMode`
@@ -276,6 +360,24 @@ Value: Boolean, enabled by default.
 Enable/disable strict blocking.
 
 Value: Boolean. enabled by default.
+
+<details><summary>Google Chrome on Windows:</summary>
+Data Type: REG_DWORD
+
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
+"strictBlockMode"=dword:00000001
+```
+</details>
+
+<details><summary>Microsoft Edge on Windows:</summary>
+Data Type: REG_DWORD
+
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge\3rdparty\extensions\cimighlppcgcoapaliogpjjdehbnofhn\policy]
+"strictBlockMode"=dword:00000001
+```
+</details>
 
 ---
 
