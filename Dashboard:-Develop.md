@@ -15,6 +15,7 @@ You can create custom DNR rules through a ([CodeMirror](https://codemirror.net/)
 For the sake of convenience, the DNR rules must be entered in [YAML](https://en.wikipedia.org/wiki/YAML)-like format. The format is not really full compliant YAML, just YAML-like, and very strict in order to ensure the parser stays simple enough. Example of valid content:
 
 ```yaml
+# Test regexFilter: ^https:\/\/[a-z]{8}\.[a-z]{2,8}\/[!.+=@][\/0-9a-z]{20,30}\.[-a-z]{2,7}$
 ---
 action:
   type: block
@@ -51,7 +52,7 @@ Though the parser will identify some errors, not all invalid DNR rules are curre
 
 The editor will report `regexFilter` values which are not supported by the DNR engine on the current platform.
 
-The editor reacts to instances of `regexFilter: ...` to report whether a regex value is supported on the current platform. This means you can test for a regex value by using `# regexFilter: ...` so that you do not have to create an actual DNR rules just for the sake of testing. When a `regexFilter` is found to be invalid, a tooltip for the value will report the error reported by the DNR API, which can be taken into account when trying to find a workaround.
+The editor reacts to instances of `regexFilter: ...` to report whether a regex value is supported on the current platform. This means you can test for a regex value by using `# regexFilter: ...` so that you do not have to create an actual DNR rules just for the sake of testing. When a `regexFilter` is found to be invalid, a tooltip for the value will show the error reported by the DNR API, which can be taken into account when trying to find a workaround.
 
 The editor will attempt to auto-complete known DNR-related keywords.
 
