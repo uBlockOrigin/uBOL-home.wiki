@@ -1,4 +1,6 @@
-Salvaged from <https://github.com/gorhill/uBlock/releases>, as per <https://github.com/uBlockOrigin/uBlock-discussions/discussions/821>.
+Release notes can be found in the [Releases section](https://github.com/uBlockOrigin/uBOL-home/releases).
+
+Here are old release notes salvaged from <https://github.com/gorhill/uBlock/releases>, as per <https://github.com/uBlockOrigin/uBlock-discussions/discussions/821> when the project was in its early days.
 
 --------------------------------------------------------------------------------
 
