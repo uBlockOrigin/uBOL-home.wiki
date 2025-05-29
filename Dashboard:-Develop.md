@@ -48,7 +48,9 @@ Any line which does not match the parser's expectation will be marked as invalid
 
 The custom DNR rules are registered when saving them to storage. The `priority` property is optional, uBOL will assign a priority just below that of the DNR rules used for "Trusted sites". If you supply a priority value, it will be added to the default value.
 
-Though the parser will identify some errors, not all invalid DNR rules are currently identified by the parser at edit time. Invalid DNR rules not caught by the editor will cause errors when the DNR rules are registered. Registration errors will be reported in a panel at the top of the editor.
+Though the parser will identify some errors, not all invalid DNR rules are currently identified by the parser at edit time. Invalid DNR rules not caught by the editor will cause errors when the DNR rules are registered. Registration errors will be reported in a panel at the top of the editor:
+
+![Screenshot from 2025-05-29 19-18-42](https://github.com/user-attachments/assets/b258e880-e5ae-4eec-9e40-e8a55eceb76f)
 
 The editor will report `regexFilter` values which are not supported by the DNR engine on the current platform.
 
