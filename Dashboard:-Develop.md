@@ -21,19 +21,16 @@ action:
   type: block
 condition:
   urlFilter: ||delvenetworks.com/player/plugins/analytics/
-priority: 10
 ---
 action:
   type: block
 condition:
   urlFilter: ||demandmedia.com/wm.js
-priority: 10
 ---
 action:
   type: block
 condition:
   urlFilter: ||desipearl.com/tracker/
-priority: 10
 ---
 ```
 
