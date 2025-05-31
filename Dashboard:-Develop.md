@@ -35,7 +35,7 @@ condition:
 ```
 
 - The only accepted indentation is two spaces
-- There must no be empty lines inside a DNR rule definition
+- There must be no empty lines inside a DNR rule definition
 - Each DNR rule must be separated with a `---` line
 - String values must not be quoted, otherwise the quotes will be considered part of the value
     - There is one exception: `''` will be parsed as an empty string
