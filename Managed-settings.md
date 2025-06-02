@@ -72,6 +72,7 @@ Value: Array of strings.
 Each string is a token which dictates what must be disabled. Currently supported tokens:
 
 - `dashboard`: Prevent changes to any setting through the dashboard.
+- `develop`: Prevent "Developer mode" from being enabled.
 - `filteringMode`: Prevent changes to either default or per-site filtering mode.
 - `zapper`: Prevent usage of the element zapper.
 
