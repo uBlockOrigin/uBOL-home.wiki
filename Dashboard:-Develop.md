@@ -1,6 +1,6 @@
 The _Develop_ pane is meant for technical users.
 
-**Non-technical users should avoid tempering with features requiring advanced knowledge about the inner workings of a browser, and more specifically about the [DNR API](https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest). Misusing the tools available in the _Develop_ pane could cause harm to your privacy and security.**
+**Non-technical users should avoid tampering with features requiring advanced knowledge about the inner workings of a browser, and more specifically about the [DNR API](https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest). Misusing the tools available in the _Develop_ pane could cause harm to your privacy and security.**
 
 The _Develop_ pane becomes available when "Developer mode" setting is enabled in the _Settings_ pane. It is disabled by default. Administrators can prevent "Developer mode" from being enabled by adding `develop` token to [managed `disabledFeatures` setting](https://github.com/uBlockOrigin/uBOL-home/wiki/Managed-settings#disabledfeatures).
 
