@@ -4,6 +4,20 @@ The _Develop_ pane is meant for technical users.
 
 The _Develop_ pane becomes available when "Developer mode" setting is enabled in the _Settings_ pane. It is disabled by default. Administrators can prevent "Developer mode" from being enabled by adding `develop` token to [managed `disabledFeatures` setting](https://github.com/uBlockOrigin/uBOL-home/wiki/Managed-settings#disabledfeatures).
 
+From the _Develop_ pane you can view and/or manually customize certain settings.
+
+For the sake of convenience, the text editor in the _Develop_ pane is [YAML](https://en.wikipedia.org/wiki/YAML)-like format. The format is not really full compliant YAML, just YAML-like, and very strict in order to ensure the parser stays simple enough.
+
+The drop-down widget at the top of the page let you select which data is to be viewed or edited.
+
+---
+
+### Filtering mode details
+
+uBOL supports four filtering modes: _no filtering_, _basic_, _optimal_, and _complete_. Typically these filtering modes are assigned through the slider widget in the popup menu, or the default filtering mode widget in the _Settings_ pane. The _"Filtering mode details"_ editor let you view and manually configure the filtering mode assigned to specific [hostnames](https://wikipedia.org/wiki/Hostname).
+
+Note that `all-urls` is a special hostname used to set the default filtering mode for all websites.
+
 ---
 
 ### Custom DNR rules
@@ -12,7 +26,7 @@ You can create custom DNR rules through a ([CodeMirror](https://codemirror.net/)
 
 **Do not add DNR rules from untrusted sources**
 
-For the sake of convenience, the DNR rules must be entered in [YAML](https://en.wikipedia.org/wiki/YAML)-like format. The format is not really full compliant YAML, just YAML-like, and very strict in order to ensure the parser stays simple enough. Example of valid content:
+Example of valid content:
 
 ```yaml
 # Test regexFilter: ^https:\/\/[a-z]{8}\.[a-z]{2,8}\/[!.+=@][\/0-9a-z]{20,30}\.[-a-z]{2,7}$
@@ -62,3 +76,9 @@ JSON-based rulesets can be imported, the content will be converted to valid YAML
 When JSON content is pasted into the editor, it will attempt to convert to YAML. It's possible to paste partially or wholly JSON-based rulesets.
 
 When disabling "Developer mode", all custom DNR rules will be unregistered from the browser's DNR engine. The custom DNR rules content will be left intact. Existing custom DNR rules will be registered into the DNR API when re-enabling "Developer mode".
+
+---
+
+### DNR rules of …
+
+You can view all the rules making up a specific ruleset present in uBOL. Unlike custom DNR rules, these rulesets cannot be edited. This is useful mostly for investigating filtering issues.
