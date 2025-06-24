@@ -73,6 +73,8 @@ Custom DNR rules can be exported into a JSON-based file, into a format known by 
 
 JSON-based rulesets can be imported, the content will be converted to valid YAML-like syntax expected by the parser.
 
+Pasting a static network filter into the editor on a DNR rule boundary will cause the filter to be converted into DNR rule syntax whenever possible.
+
 When JSON content is pasted into the editor, it will attempt to convert to YAML. It's possible to paste partially or wholly JSON-based rulesets.
 
 When disabling "Developer mode", all custom DNR rules will be unregistered from the browser's DNR engine. The custom DNR rules content will be left intact. Existing custom DNR rules will be registered into the DNR API when re-enabling "Developer mode".
