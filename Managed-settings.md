@@ -74,7 +74,8 @@ Each string is a token which dictates what must be disabled. Currently supported
 - `dashboard`: Prevent changes to any setting through the dashboard.
 - `develop`: Prevent "Developer mode" from being enabled.
 - `filteringMode`: Prevent changes to either default or per-site filtering mode.
-- `zapper`: Prevent usage of the element zapper.
+- `picker`: Prevent access to tool used to create custom filters.
+- `zapper`: Prevent access to tool used to remove elements from a webpage.
 
 <details><summary>Chromium on GNU/Linux:</summary>
 
