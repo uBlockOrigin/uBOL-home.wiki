@@ -2,5 +2,4 @@
 - Dashboard
     - [Develop](https://github.com/uBlockOrigin/uBOL-home/wiki/Dashboard:-Develop)
 - [Managed settings](./Managed-settings) (for admins)
-- [Availability of MV3 APIs used by uBOL](./Availability-of-MV3-APIs-used-by-uBOL)
 - [Release notes (salvaged)](./Release-notes-(salvaged))
