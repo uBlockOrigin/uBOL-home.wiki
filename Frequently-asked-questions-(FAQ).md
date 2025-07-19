@@ -2,8 +2,9 @@
 
 ## Frequently asked questions (FAQ)
 
-uBO = uBlock Origin.
-uBOL = uBlock Origin Lite.
+_**uBO**_ = uBlock Origin.
+
+_**uBOL**_ = uBlock Origin Lite.
 
 ---
 
