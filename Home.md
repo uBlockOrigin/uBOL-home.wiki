@@ -1,3 +1,4 @@
+- [Quick guide](./Quick-guide)
 - [Frequently asked questions (FAQ)](./Frequently-asked-questions-(FAQ))
 - Dashboard
     - [Develop](https://github.com/uBlockOrigin/uBOL-home/wiki/Dashboard:-Develop)
