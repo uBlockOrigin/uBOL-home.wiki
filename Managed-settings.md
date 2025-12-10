@@ -382,10 +382,10 @@ Data Type: REG_DWORD
 
 ---
 
-Documentation from other people:
+## Third-party guides
 
-- ["Configuration steps"](https://github.com/uBlockOrigin/uBOL-home/discussions/316#discussioncomment-12654312) by 
-[@mauromortier](https://github.com/mauromortier)
+- ["Deploying and configuring uBlock Origin Lite with PowerShell and Microsoft Intune"](https://www.imab.dk/enterprise-ad-blocking-deploying-and-configuring-ublock-origin-lite-with-powershell-and-microsoft-intune/) by [Martin Bengtsson](https://github.com/imabdk)
+- ["Configuration steps"](https://github.com/uBlockOrigin/uBOL-home/discussions/316#discussioncomment-12654312) by [@mauromortier](https://github.com/mauromortier)
 
 People who know how to manage those settings under other OSes are welcome to contribute their knowledge here for the benefit of others, feel free to add useful information.
 
