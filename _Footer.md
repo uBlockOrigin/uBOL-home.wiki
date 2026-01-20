@@ -1,0 +1,1 @@
+https://github.com/uBlockOrigin/uBOL-home.wiki.git
