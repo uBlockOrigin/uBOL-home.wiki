@@ -67,11 +67,13 @@ Keep in mind that uBO's own JavaScript-based network filtering engine has been m
 
 ### Filtering capabilities which can't be ported to MV3
 
-Because the [declarativeNetRequest API](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest) does not support the ability to enforce rules according to the top context, i.e. the URL in the address bar, the following capabilities can't be supported:
+~~Because the [declarativeNetRequest API](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest) does not support the ability to enforce rules according to the top context, i.e. the URL in the address bar, the following capabilities can't be supported:~~
 
-- [No remote fonts](https://github.com/gorhill/uBlock/wiki/Per-site-switches#no-remote-fonts) and [no scripting](https://github.com/gorhill/uBlock/wiki/Per-site-switches#no-scripting) per-site switches
-- [Dynamic filtering](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering:-quick-guide)
-- [Dynamic URL filtering](https://github.com/gorhill/uBlock/wiki/Dynamic-URL-filtering)
+- ~~[No remote fonts](https://github.com/gorhill/uBlock/wiki/Per-site-switches#no-remote-fonts) and [no scripting](https://github.com/gorhill/uBlock/wiki/Per-site-switches#no-scripting) per-site switches~~
+- ~~[Dynamic filtering](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering:-quick-guide)~~
+- ~~[Dynamic URL filtering](https://github.com/gorhill/uBlock/wiki/Dynamic-URL-filtering)~~
+
+Chromium 145 introduced `topDomains`/`excludedTopDomains` conditions, so the above is now theoretically now possible. However for dynamic filtering this would require a webRequest listener which would constantly wake up the service worker, thus going against the efficiency goal of uBO Lite.
 
 The declarativeNetRequest API does not allow to filter according to the content of response headers, thus not possible:
 
