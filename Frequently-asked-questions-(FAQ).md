@@ -76,7 +76,7 @@ Because the [declarativeNetRequest API](https://developer.mozilla.org/en-US/docs
 The declarativeNetRequest API does not allow to filter according to the content of response headers, thus not possible:
 
 - [No large media elements](https://github.com/gorhill/uBlock/wiki/Per-site-switches#no-large-media-elements) per-site switch ([webextensions #461](https://github.com/w3c/webextensions/issues/461))
-- [`header=` filter option](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#header) ([webextensions #460](https://github.com/w3c/webextensions/issues/460))
+- ~~[`header=` filter option](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#header)~~ ([webextensions #460](https://github.com/w3c/webextensions/issues/460))
 
 The following filter options can't be translated into DNR rules:
 
