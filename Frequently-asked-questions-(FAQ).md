@@ -92,7 +92,7 @@ The following filter options can't be translated into DNR rules:
 - [`ipaddress=`](https://github.com/uBlockOrigin/uBlock-issues/wiki/Static-filter-syntax#ipaddress), can't use IP address as a condition to block/unblock (full support is only possible with Firefox MV2)
 - [`urlskip=`](https://github.com/uBlockOrigin/uBlock-issues/wiki/Static-filter-syntax#urlskip), this requires programmatic steps to extract a URL from another URL (partial support, for strict-blocked pages only)
 
-[CNAME-uncloaking](https://en.wikipedia.org/wiki/UBlock_Origin#CNAME-uncloaking_third-party_trackers_in_Firefox) is up to each DNR implementation; no DNR implementation supports this capability at the time of writing.
+[CNAME-uncloaking](https://en.wikipedia.org/wiki/UBlock_Origin#CNAME_Uncloaking) is up to each DNR implementation; no DNR implementation supports this capability at the time of writing.
 
 ---
 
