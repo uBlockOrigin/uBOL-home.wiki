@@ -1,1 +1,0 @@
-Integrity will force each user to be held accountable.
