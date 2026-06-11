@@ -16,6 +16,7 @@ For more general information about configuring policy for extensions, see <https
 - [`disabledFeatures`](#disabledfeatures)
 - [`disableFirstRunPage`](#disablefirstrunpage)
 - [`noFiltering`](#nofiltering)
+- [`popupBlockMode`](#popupblockmode)
 - [`rulesets`](#rulesets)
 - [`showBlockedCount`](#showblockedcount)
 - [`strictBlockMode`](#strictblockmode)
@@ -252,6 +253,32 @@ OS-agnostic Chrome policy on https://admin.google.com/ac/chrome/apps/user?ref=br
 
 ---
 
+### `popupBlockMode`
+
+Enable/disable popup blocking.
+
+Value: Boolean. Enabled by default.
+
+<details><summary>Google Chrome on Windows:</summary>
+Data Type: REG_DWORD
+
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\3rdparty\extensions\ddkjiahejlhfcafbddmgiahcphecmpfh\policy]
+"popupBlockMode"=dword:00000001
+```
+</details>
+
+<details><summary>Microsoft Edge on Windows:</summary>
+Data Type: REG_DWORD
+
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge\3rdparty\extensions\cimighlppcgcoapaliogpjjdehbnofhn\policy]
+"popupBlockMode"=dword:00000001
+```
+</details>
+
+---
+
 ### `rulesets`
 
 Enable/disable specific rulesets.
@@ -360,7 +387,7 @@ Data Type: REG_DWORD
 
 Enable/disable strict blocking.
 
-Value: Boolean. enabled by default.
+Value: Boolean. Enabled by default.
 
 <details><summary>Google Chrome on Windows:</summary>
 Data Type: REG_DWORD
