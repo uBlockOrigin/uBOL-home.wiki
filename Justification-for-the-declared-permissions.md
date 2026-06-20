@@ -33,6 +33,8 @@ To be able to declaratively inject CSS/JS content scripts for better content fil
 
 Since users can explicitly subscribe to filter lists hosted on remote servers, it is required to have enough storage so that the result of parsing/compiling these subscribed filter lists can be cached locally for efficiency purpose, to avoid having to fetch/parse/compile every time the user change the set of enabled filter lists.
 
+For chunks of data containing data structures beyond JSON-compatible ones, a serializer/deserializer is used to convert to/from Unicode strings, optionally with compression for large data structures.
+
 ## [`userScripts`](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/userScripts)
 
 To allow user to create their own user custom filters, or to allow users to explicitly subscribe to filter lists hosted on remote servers. Custom filters and filter lists are compiled into dynamic DNR rules (network-based filters) and as declaratively injected user scripts (cosmetic- and scriptlet-based filters).
