@@ -13,7 +13,7 @@ To declaratively tell the browser which network requests to block, not block, re
 
 ## [`offscreen`](https://developer.chrome.com/docs/extensions/reference/api/offscreen)
 
-An offscreen document is used as a replacement for dynamic import, which not possible inside a service worker. This ensures the service worker stays lean by not loading JS code which is used only intermittently as a result of the user opting in to create their own filters or explicitly subscribe to filter lists hosted on remote servers.
+An offscreen document is used as a replacement for dynamic import, which not possible inside a service worker. This ensures the service worker stays lean by not loading JS code which is used only intermittently as a result of the user opting in to create their own filters or to explicitly subscribe to filter lists hosted on remote servers.
 
 The offscreen document is used to execute code which parse and compile filters or filter lists so as to keep the service worker as lean as possible when there is no need to parse and compile filters and/or filter lists.
 
