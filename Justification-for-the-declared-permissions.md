@@ -27,7 +27,7 @@ To be able to declaratively inject CSS/JS content scripts for better content fil
 
 `storage.local`: To persist user settings and data across browser launches.
 
-`storage.session`: To speed up service worker initialization time by persisting data always required by the service worker.
+`storage.session`: To speed up service worker initialization time by persisting mutable data always required by the service worker.
 
 ## [`unlimitedStorage`](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/permissions#unlimited_storage)
 
