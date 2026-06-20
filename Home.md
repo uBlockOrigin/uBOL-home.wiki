@@ -1,4 +1,5 @@
 - [Quick guide](./Quick-guide)
+- [Justification for the declared permissions](./Justification-for-the-declared-permissions)
 - [Frequently asked questions (FAQ)](./Frequently-asked-questions-(FAQ))
 - Dashboard
     - [Develop](https://github.com/uBlockOrigin/uBOL-home/wiki/Dashboard:-Develop)
