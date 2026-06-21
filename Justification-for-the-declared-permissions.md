@@ -39,7 +39,7 @@ For chunks of data containing data structures that aren’t JSON-compatible, a s
 
 To allow user to create their own user custom filters, or to explicitly subscribe to filter lists hosted on remote servers. Custom filters and filter lists are compiled into dynamic DNR rules (network-based filters) and declaratively injected user scripts (cosmetic- and scriptlet-based filters).
 
-The scriptlet-based filters crafted by the user or imported from subscribed filter lists hosted on remote servers are always limited to a existing library of code snippets packaged in the [extension's `/js/resources/`](https://github.com/uBlockOrigin/uBOL-home/tree/main/chromium/js/resources).
+The scriptlet-based filters crafted by the user or imported from subscribed filter lists hosted on remote servers are always limited to an existing library of code snippets packaged in the extension's [`/js/resources/`](https://github.com/uBlockOrigin/uBOL-home/tree/main/chromium/js/resources) directory.
 
 Official documentation is for scriptlets is under "Scriptlet injection" at: <https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#scriptlet-injection>
 
