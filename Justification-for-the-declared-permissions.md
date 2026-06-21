@@ -41,7 +41,7 @@ To allow user to create their own user custom filters, or to explicitly subscrib
 
 The scriptlet-based filters crafted by the user or imported from subscribed filter lists hosted on remote servers are always limited to an existing library of code snippets packaged in the extension's [`/js/resources/`](https://github.com/uBlockOrigin/uBOL-home/tree/main/chromium/js/resources) directory.
 
-Official documentation is for scriptlets is under "Scriptlet injection" at: <https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#scriptlet-injection>
+Official documentation for scriptlets is under "Scriptlet injection" at: <https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#scriptlet-injection>
 
 ## [Host permission `<all_urls>`](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/host_permissions)
 
