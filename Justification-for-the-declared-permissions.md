@@ -15,9 +15,9 @@ To declaratively tell the browser which network requests to block, not block, re
 
 An offscreen document is used as a replacement for dynamic import, which not possible inside a service worker. This ensures the service worker stays lean by not loading JS code which is used only intermittently as a result of the user opting in to create their own filters or to explicitly subscribe to filter lists hosted on remote servers.
 
-The offscreen document is used to execute code which parse and compile the user's own filters or subscribed filter lists so as to keep the service worker as lean as possible when there is no need to parse and compile filters and/or filter lists.
+The offscreen document is used to execute code which parses and compiles the user's own filters or subscribed filter lists, keeping the service worker as lean as possible when there's no need to parse and compile filters and/or filter lists. If the explicitly subscribed filter lists aren't cached locally, they'll be fetched from their respective remote servers from within the offscreen document.
 
-The `reason` parameter used is "WORKERS" even though the offscreen document doesn't use worker -- I couldn't find a better matching reason. In effect, the offscreen document itself acts as a service worker spun by the actual extension's service worker when needed.
+The `reason` parameter used is "WORKERS" even though the offscreen document doesn't use worker -- I couldn't find a better matching value. In effect, the offscreen document itself acts as a service worker spun up by the extension's actual service worker when needed.
 
 ## [`scripting`](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/scripting)
 
