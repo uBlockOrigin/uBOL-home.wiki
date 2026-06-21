@@ -75,10 +75,9 @@ Keep in mind that uBO's own JavaScript-based network filtering engine has been m
 
 Chromium 145 introduced `topDomains`/`excludedTopDomains` conditions, so the above is now theoretically possible. However for dynamic filtering this would require a webRequest listener which would constantly wake up the service worker, thus going against the efficiency goal of uBO Lite.
 
-The declarativeNetRequest API does not allow to filter according to the content of response headers, thus not possible:
+The declarativeNetRequest API does not allow to programmatically filter according to the content of response headers, thus not possible:
 
 - [No large media elements](https://github.com/gorhill/uBlock/wiki/Per-site-switches#no-large-media-elements) per-site switch ([webextensions #461](https://github.com/w3c/webextensions/issues/461))
-- ~~[`header=` filter option](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#header)~~ ([webextensions #460](https://github.com/w3c/webextensions/issues/460))
 
 The following filter options can't be translated into DNR rules:
 
