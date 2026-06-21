@@ -17,7 +17,7 @@ An offscreen document is used as a replacement for dynamic import, which not pos
 
 The offscreen document is used to execute code which parses and compiles the user's own filters or subscribed filter lists, keeping the service worker as lean as possible when there's no need to parse and compile filters and/or filter lists. If the explicitly subscribed filter lists aren't cached locally, they'll be fetched from their respective remote servers from within the offscreen document.
 
-The `reason` parameter used is "WORKERS" even though the offscreen document doesn't use worker -- I couldn't find a better matching value. In effect, the offscreen document itself acts as a service worker spun up by the extension's actual service worker when needed.
+The `reason` parameter used is "WORKERS" even though the offscreen document doesn't use a worker -- I couldn't find a better matching value. In effect, the offscreen document itself acts as a service worker spun up by the extension's actual service worker when needed.
 
 ## [`scripting`](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/scripting)
 
