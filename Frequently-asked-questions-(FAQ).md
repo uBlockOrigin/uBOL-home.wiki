@@ -86,6 +86,7 @@ The following filter options can't be translated into DNR rules:
 - [`redirect-rule=`](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#redirect-rule): the DNR API does not support redirect-if-blocked concept ([webextensions #493](https://github.com/w3c/webextensions/issues/493))
 - Regex-based [`removeparam=`](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#removeparam) modifier filter options
 - Exceptions for [all modifier filter options](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#modifier-filters) are not possible
+    - Workarounds exist for `removeparam=` and `csp=` by carefully tuning the `priority` property.
 - Many very useful regex-based filters used in uBO are not allowed, or are rejected by the DNR API ([webextensions #344](https://github.com/w3c/webextensions/issues/344))
 - [`replace=`](https://github.com/uBlockOrigin/uBlock-issues/wiki/Static-filter-syntax#replace), can't modify the response body (full support is only possible with Firefox MV2)
 - [`ipaddress=`](https://github.com/uBlockOrigin/uBlock-issues/wiki/Static-filter-syntax#ipaddress), can't use IP address as a condition to block/unblock (full support is only possible with Firefox MV2)
