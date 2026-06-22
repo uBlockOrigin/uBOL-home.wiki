@@ -4,4 +4,5 @@
 - Dashboard
     - [Develop](https://github.com/uBlockOrigin/uBOL-home/wiki/Dashboard:-Develop)
 - [Managed settings](./Managed-settings) (for admins)
+- [Privacy policy](./Privacy-policy)
 - [Release notes (salvaged)](./Release-notes-(salvaged))
