@@ -84,6 +84,7 @@ The following filter options can't be translated into DNR rules:
 - [`strict1p`](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#strict1p), [`strict3p`](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#strict3p): whether a network request is same-origin as its initiator
 - Entity-based values for [`domain=`](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#domain) filter option ([webextensions #394](https://github.com/w3c/webextensions/issues/394))
 - [`redirect-rule=`](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#redirect-rule): the DNR API does not support redirect-if-blocked concept ([webextensions #493](https://github.com/w3c/webextensions/issues/493))
+- Click-to-load embedded contexts through `redirect=click2load.html` filter option
 - Regex-based [`removeparam=`](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#removeparam) modifier filter options
 - Exceptions for [all modifier filter options](https://github.com/gorhill/uBlock/wiki/Static-filter-syntax#modifier-filters) are not possible
     - Workarounds exist for `removeparam=` and `csp=` by carefully tuning the `priority` property.
