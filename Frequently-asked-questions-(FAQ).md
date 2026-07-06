@@ -73,7 +73,7 @@ Keep in mind that uBO's own JavaScript-based network filtering engine has been m
 - ~~[Dynamic filtering](https://github.com/gorhill/uBlock/wiki/Dynamic-filtering:-quick-guide)~~
 - ~~[Dynamic URL filtering](https://github.com/gorhill/uBlock/wiki/Dynamic-URL-filtering)~~
 
-Chromium 145 introduced `topDomains`/`excludedTopDomains` conditions, so the above is now theoretically partially possible. "Partially" because it's still not possible to block according to whether a network request is first- or third-party to the top domain. Also, for dynamic filtering this would require a webRequest listener which would constantly wake up the service worker, thus going against the efficiency goal of uBO Lite.
+Chromium 145 introduced `topDomains`/`excludedTopDomains` conditions, so the above is now theoretically **partially** possible. "Partially" because it's still not possible to block according to whether a network request is first- or third-party to the top domain. Also, for dynamic filtering this would require a webRequest listener which would constantly wake up the service worker, thus going against the efficiency goal of uBO Lite.
 
 The declarativeNetRequest API does not allow to programmatically filter according to the content of response headers, thus not possible:
 
