@@ -124,9 +124,9 @@ Not really at this point. Special attention has been given to generate the small
 
 The current limit imposed by the various implementations is a guaranteed [30K](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/GUARANTEED_MINIMUM_STATIC_RULES). It is possible for an extension to use more rules, but anything above [above the global limit](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/declarativeNetRequest/getAvailableStaticRuleCount) will not be enforced. Currently, the global limit in Chromium is 330K static rules.
 
-The default ruleset in uBOL hovers around 17K when using _Optimal_ or _Complete_ mode (less in _Basic_ mode).
+The default ruleset in uBOL hovers around 17K when using _Optimal_ or _Complete_ mode.
 
-When also enabling all five _Annoyances_ rulesets, three _Miscellaneous_ rulesets, and one large regional ruleset, the total number of DNR rules is still under 30K.
+When also enabling all seven _Annoyances_ rulesets, two _Privacy_ rulesets, and one large regional ruleset, the total number of DNR rules is just slightly above 30K, which should be fine when not using other content blockers along with uBOL since the effective limit is far higher at 330K.
 
 ---
 
