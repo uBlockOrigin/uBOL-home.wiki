@@ -16,7 +16,7 @@ When the default mode is _basic_, uBOL will still filter network requests, but w
 
 ---
 
-### The default filtering mode automatically switches back to _basic_
+### Any browser: The default filtering mode automatically switches back to _basic_
 
 This happens if you do not give uBOL the permissions to "read and change" data on all websites by default:
 
@@ -37,3 +37,15 @@ Safari ⇒ "Settings..."<br>
 Settings ⇒ Apps ⇒ Safari ⇒ Extensions ⇒ uBlock Origin Lite<br>
 <img width="368" height="800" alt="Screenshot 2026-07-28 at 09 51 21" src="https://github.com/user-attachments/assets/daa9c445-41e8-4715-98b4-e8fae55a9939" />
 </details>
+
+---
+
+### Safari: uBOL does not filter anything
+
+This happens if you do not allow content blockers in Safari.
+
+<details><summary>Safari (macOS)</summary>
+Safari ⇒ "Settings..."<br>
+<img width="868" height="638" alt="signal-2026-07-28-10-08-16-688" src="https://github.com/user-attachments/assets/8e1f59f7-fa84-4906-8a51-a4c6e0fedfd8" />
+</details>
+
