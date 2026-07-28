@@ -1,5 +1,8 @@
 Self-diagnose the proper functioning of uBO Lite (uBOL).
 
+- [The default filtering mode automatically switches back to _basic_](#any-browser-the-default-filtering-mode-automatically-switches-back-to-basic)
+- [Safari: uBOL does not filter anything](#safari-ubol-does-not-filter-anything)
+
 ---
 
 ### Default filtering mode
