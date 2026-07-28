@@ -34,7 +34,7 @@ Safari ⇒ "Settings..."<br>
 </details>
 
 <details><summary>Safari (iOS)</summary>
-Settings ⇒ Apps ⇒ Safari ⇒ Extensions ⇒ uBlock Origin Lite<br>
+Settings ⇒ Apps ⇒ Safari ⇒ Extensions ⇒ "uBlock Origin Lite"<br>
 <img width="368" height="800" alt="Screenshot 2026-07-28 at 09 51 21" src="https://github.com/user-attachments/assets/daa9c445-41e8-4715-98b4-e8fae55a9939" />
 </details>
 
@@ -49,5 +49,12 @@ Safari ⇒ "Settings..."<br>
 <img width="868" height="638" alt="signal-2026-07-28-10-08-16-688" src="https://github.com/user-attachments/assets/8e1f59f7-fa84-4906-8a51-a4c6e0fedfd8" /><br>
 Above is the default setting for all websites. Be sure that content blockers are not disallowed on a given website:<br>
 <img width="472" height="470" alt="signal-2026-07-28-10-14-24-469" src="https://github.com/user-attachments/assets/168917b2-90ad-45f9-b7bf-5e4a2eef657f" />
+</details>
+
+<details><summary>Safari (iOS)</summary>
+Settings ⇒ Apps ⇒ Safari ⇒ "Settings for Websites" section ⇒ "Content Blockers"<br>
+<img width="368" height="800" alt="Screenshot 2026-07-28 at 10 44 30" src="https://github.com/user-attachments/assets/e85d765a-5de7-4c8f-aee5-a385be5896a4" /><br>
+Above is the default setting for all websites. Be sure that content blockers are not disallowed on a given website:<br>
+<img width="368" height="800" alt="Example Domain" src="https://github.com/user-attachments/assets/ea44b02a-781b-4cd9-921e-71792dce7ec6" />
 </details>
 
