@@ -29,7 +29,8 @@ This happens if you do not give uBOL the permissions to "read and change" data o
 </details>
 
 <details><summary>Safari (macOS)</summary>
-Safari → "Settings..."
+Safari ⇒ "Settings..."
+
 <img width="800" height="574" alt="signal-2026-07-28-09-42-29-402_002" src="https://github.com/user-attachments/assets/36db3612-38cd-4ff5-93e1-662e3d246cf0" />
 </details>
 
