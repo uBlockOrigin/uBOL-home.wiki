@@ -4,13 +4,10 @@ Self-diagnose the proper functioning of uBO Lite (uBOL).
 
 ### Default filtering mode
 
-The default filtering mode of uBOL is meant to be _optimal_:
 
-<img width="277" height="411" alt="Screenshot from 2026-07-28 09-15-10" src="https://github.com/user-attachments/assets/39c1818c-45c1-47f7-ae24-ff6cf145dc68" />
-
-When the filtering mode is _optimal_, it is possible that some ad placeholders are left behind on a given site. If this happens and you want to get rid of the placeholders, set the filtering mode to _complete_ for that site:
-
-<img width="277" height="411" alt="Screenshot from 2026-07-28 09-18-57" src="https://github.com/user-attachments/assets/1c832a82-eb50-4931-801d-294e30eedade" />
+| The default filtering mode of uBOL is meant to be _optimal_ | In _optimal_ mode, some ad placeholders may remain. Switch to _complete_ mode for that site to hide them. |
+|:--- |:--- |
+| <img width="277" height="411" alt="Screenshot from 2026-07-28 09-15-10" src="https://github.com/user-attachments/assets/39c1818c-45c1-47f7-ae24-ff6cf145dc68" /> | <img width="277" height="411" alt="Screenshot from 2026-07-28 09-18-57" src="https://github.com/user-attachments/assets/1c832a82-eb50-4931-801d-294e30eedade" /> |
 
 When the default mode is _basic_, uBOL will still filter network requests, but will not apply cosmetic- or scriptlet-based filters.
 
