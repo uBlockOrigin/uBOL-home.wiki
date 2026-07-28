@@ -10,7 +10,7 @@ When the filtering mode is _optimal_, it is possible that some ad placeholders a
 
 <img width="277" height="411" alt="Screenshot from 2026-07-28 09-18-57" src="https://github.com/user-attachments/assets/1c832a82-eb50-4931-801d-294e30eedade" />
 
-### Default filtering mode automatically switch back to _basic_
+### The default filtering mode automatically switches back to _basic_
 
 This happens if you do not give uBOL the permissions to "read and change" data on all websites by default:
 
