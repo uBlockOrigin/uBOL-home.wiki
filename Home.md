@@ -1,8 +1,8 @@
 - [Quick guide](./Quick-guide)
+- [Privacy policy](./Privacy-policy)
 - [Justification for the declared permissions](./Justification-for-the-declared-permissions)
 - [Frequently asked questions (FAQ)](./Frequently-asked-questions-(FAQ))
 - Dashboard
     - [Develop](https://github.com/uBlockOrigin/uBOL-home/wiki/Dashboard:-Develop)
 - [Managed settings](./Managed-settings) (for admins)
-- [Privacy policy](./Privacy-policy)
 - [Release notes (salvaged)](./Release-notes-(salvaged))
