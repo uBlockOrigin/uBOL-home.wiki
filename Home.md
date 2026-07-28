@@ -1,4 +1,5 @@
 - [Quick guide](./Quick-guide)
+- [Troubleshooting](./Troubleshooting)
 - [Privacy policy](./Privacy-policy)
 - [Justification for the declared permissions](./Justification-for-the-declared-permissions)
 - [Frequently asked questions (FAQ)](./Frequently-asked-questions-(FAQ))
