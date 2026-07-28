@@ -1,6 +1,6 @@
 Self-diagnose the proper functioning of uBO Lite (uBOL).
 
-- [The default filtering mode automatically switches back to _basic_](#any-browser-the-default-filtering-mode-automatically-switches-back-to-basic)
+- [The default filtering mode automatically switches back to _basic_](#the-default-filtering-mode-automatically-switches-back-to-basic)
 - [Safari: uBOL does not filter anything](#safari-ubol-does-not-filter-anything)
 
 ---
@@ -16,7 +16,7 @@ When the default mode is _basic_, uBOL will still filter network requests, but w
 
 ---
 
-### Any browser: The default filtering mode automatically switches back to _basic_
+### The default filtering mode automatically switches back to _basic_
 
 This happens if you do not give uBOL the permissions to "read and change" data on all websites by default:
 
