@@ -46,6 +46,8 @@ This happens if you do not allow content blockers in Safari.
 
 <details><summary>Safari (macOS)</summary>
 Safari ⇒ "Settings..."<br>
-<img width="868" height="638" alt="signal-2026-07-28-10-08-16-688" src="https://github.com/user-attachments/assets/8e1f59f7-fa84-4906-8a51-a4c6e0fedfd8" />
+<img width="868" height="638" alt="signal-2026-07-28-10-08-16-688" src="https://github.com/user-attachments/assets/8e1f59f7-fa84-4906-8a51-a4c6e0fedfd8" /><br>
+Above is the default setting for all websites. Be sure that content blockers are not disallowed on a given website:<br>
+<img width="472" height="470" alt="signal-2026-07-28-10-14-24-469" src="https://github.com/user-attachments/assets/168917b2-90ad-45f9-b7bf-5e4a2eef657f" />
 </details>
 
