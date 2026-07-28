@@ -1,0 +1,23 @@
+Self-diagnose the proper functioning of uBO Lite (uBOL).
+
+### Default filtering mode
+
+The default filtering mode of uBOL is meant to be _optimal_:
+
+<img width="277" height="411" alt="Screenshot from 2026-07-28 09-15-10" src="https://github.com/user-attachments/assets/39c1818c-45c1-47f7-ae24-ff6cf145dc68" />
+
+When the filtering mode is _optimal_, it is possible that some ad placeholders are left behind on a given site. If this happens and you want to get rid of the placeholders, set the filtering mode to _complete_ for that site:
+
+<img width="277" height="411" alt="Screenshot from 2026-07-28 09-18-57" src="https://github.com/user-attachments/assets/1c832a82-eb50-4931-801d-294e30eedade" />
+
+### Default filtering mode automatically switch back to _basic_
+
+This happens if you do not give uBOL the permissions to "read and change" data on all websites by default:
+
+<details><summary>Chromium</summary>
+<img width="682" height="714" alt="Screenshot from 2026-07-28 09-32-56" src="https://github.com/user-attachments/assets/750556a3-e6cc-44da-bac4-66a0ae641448" />
+</details>
+
+<details><summary>Firefox</summary>
+<img width="663" height="554" alt="Screenshot from 2026-07-28 09-29-05" src="https://github.com/user-attachments/assets/7184931f-2845-43b5-a92e-fbe0dd6c0c81" />
+</details>
