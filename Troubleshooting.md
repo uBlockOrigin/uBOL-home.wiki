@@ -42,7 +42,7 @@ Settings ⇒ Apps ⇒ Safari ⇒ Extensions ⇒ "uBlock Origin Lite"<br>
 
 ### Safari: uBOL does not filter anything
 
-This happens if you do not allow content blockers in Safari.
+This happens if you do not allow content blockers in Safari. You need to be sure the "Content Blockers" setting is enabled for all websites.
 
 <details><summary>Safari (macOS)</summary>
 Safari ⇒ "Settings..."<br>
@@ -58,3 +58,13 @@ Above is the default setting for all websites. Be sure that content blockers are
 <img width="368" height="800" alt="Example Domain" src="https://github.com/user-attachments/assets/ea44b02a-781b-4cd9-921e-71792dce7ec6" />
 </details>
 
+#### I can't find the "Content Blockers" setting
+
+This is a Safari bug (see [Bug 303800](https://bugs.webkit.org/show_bug.cgi?id=303800)). The "Content Blockers" setting appears only after you install a third-party content blocker from the ‌App Store‌ -- uBOL is primarily considered a "browser extension", hence it's not meant to be affected by the "Content Blockers" setting.
+
+To ensure the "Content Blockers" setting is enabled for all websites:
+- Install a third-party content blocker from the ‌App Store‌ (probably the one you had already installed in the past)
+- The "Content Blockers" setting should now be available, be sure it is enabled for all websites (see above)
+- You can now remove the content blocker you just installed
+
+uBOL should now be able to filters properly all websites.
