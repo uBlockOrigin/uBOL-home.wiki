@@ -21,3 +21,7 @@ This happens if you do not give uBOL the permissions to "read and change" data o
 <details><summary>Firefox</summary>
 <img width="663" height="554" alt="Screenshot from 2026-07-28 09-29-05" src="https://github.com/user-attachments/assets/7184931f-2845-43b5-a92e-fbe0dd6c0c81" />
 </details>
+
+<details><summary>Safari (macOS)</summary>
+<img width="800" height="574" alt="signal-2026-07-28-09-42-29-402_002" src="https://github.com/user-attachments/assets/36db3612-38cd-4ff5-93e1-662e3d246cf0" />
+</details>
