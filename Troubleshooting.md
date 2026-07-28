@@ -60,7 +60,7 @@ Above is the default setting for all websites. Be sure that content blockers are
 
 #### I can't find the "Content Blockers" setting
 
-This is a Safari bug (see [Bug 303800](https://bugs.webkit.org/show_bug.cgi?id=303800)). The "Content Blockers" setting appears only after you install a third-party content blocker from the ‌App Store‌ -- uBOL is primarily considered a "browser extension", hence it's not meant to be affected by the "Content Blockers" setting.
+This is a Safari bug (see [Bug 303800](https://bugs.webkit.org/show_bug.cgi?id=303800)). The "Content Blockers" setting appears only after you install a third-party content blocker from the ‌App Store‌ -- uBOL is primarily considered a "browser extension", hence it's not meant to be affected by the "Content Blockers" setting, but the bug causes uBOL to be partially affected.
 
 To ensure the "Content Blockers" setting is enabled for all websites:
 - Install a third-party content blocker from the ‌App Store‌ (probably the one you had already installed in the past)
