@@ -14,6 +14,6 @@ Use _"Create a custom filter"_ tool to permanently remove an element from view.
 
 This tool can be used to create filters, which purpose is to remove elements from view permanently, i.e. each time you will visit a site in the future.
 
-When you click an element with this tool, it will open a dialog which allows you to fine tune the suggested filter. You should always verify that the filter to be created optimally target the element(s) you want to remove from view. The basic view of the dialog allows you to fine tune using a simple slider. You can expand the dialog to get more control over the fine tuning, up to manually writing your own filters if you are familiar with cosmetic filter syntax.
+When you click an element with this tool, it will open a dialog which allows you to fine tune the suggested filter. You should always verify that the filter to be created optimally targets the element(s) you want to remove from view. The basic view of the dialog allows you to fine tune using a simple slider. You can expand the dialog to get more control over the fine tuning, up to manually writing your own filters if you are familiar with cosmetic filter syntax.
 
 Filters created with this tool can be seen in the _"Custom filters"_ pane in the dashboard, where you can edit/delete filters you created.
