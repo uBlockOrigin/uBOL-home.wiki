@@ -136,6 +136,8 @@ For Chromium-based browsers specifically, MV3-based content blockers which are e
 
 Note though that this is not an issue for Firefox MV2-based uBO, see [uBlock Origin works best on Firefox / Browser launch](https://github.com/gorhill/uBlock/wiki/uBlock-Origin-works-best-on-Firefox#browser-launch).
 
+Additionally, MV3's declarativeNetRequest API takes care to collapse the placeholder of blocked resources (i.e. images, iframes, etc.) This has to be done programmatically through a content script in MV2.
+
 ---
 
 ### Is uBO Lite a bad faith attempt at converting uBO to MV3?
