@@ -1,3 +1,10 @@
+### Disable uBOL for a specific site
+
+Move the filtering mode slider completely to the left while on the site:
+
+<img width="275" height="410" alt="Screenshot from 2026-09-05 09-56-22" src="https://github.com/user-attachments/assets/79d7de26-0280-4e51-aa84-3e156f89dd84" /> ⇉ <img width="275" height="410" alt="Screenshot from 2026-09-05 09-54-57" src="https://github.com/user-attachments/assets/9d8ae64e-4b0b-48d6-836c-234c98e9a1cb" />
+
+
 ## Popup panel tools
 
 The popup panel offers a few tools.
